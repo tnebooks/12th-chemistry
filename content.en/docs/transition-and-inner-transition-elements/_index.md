@@ -3,6 +3,8 @@ title: 'Transition and Inner Transition Elements'
 categories:
     - transition-and-inner-transition-elements
 weight: 4
+tags:
+    - quarterly
 summary: "This unit explains the chemistry of transition and inner transition elements, focusing on d-block and f-block elements in the periodic table. It describes their electronic configurations, variable oxidation states, magnetic properties, and formation of colored compounds. The unit also highlights the importance of these elements in catalysts, alloys, and industrial applications."
 ---
 
