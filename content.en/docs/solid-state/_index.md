@@ -3,6 +3,9 @@ title: 'Solid State'
 categories:
     - solid-state
 weight: 6
+tags:
+    - mid-term-1
+    - quarterly
 summary: "This unit explains the classification of solids, distinguishing between crystalline and amorphous solid states. It describes crystal lattices, unit cells, packing efficiency, and the application of Bragg's equation in analyzing crystal structures. The unit also highlights various stoichiometric and non-stoichiometric defects, along with the electrical and magnetic properties of solids."
 ---
 

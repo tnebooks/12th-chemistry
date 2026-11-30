@@ -3,6 +3,9 @@ title: 'p-Block Elements-I'
 categories:
     - p-block-elements-i
 weight: 2
+tags:
+    - mid-term-1
+    - quarterly
 summary: "This unit introduces the chemistry of p-block elements, focusing on the elements present in groups 13 to 18 of the periodic table. It explains their general electronic configuration, trends in physical and chemical properties, and important compounds. The unit also highlights the unique behavior of these elements due to their valence electron configurations."
 ---
 # 2. p-Block Elements-I
