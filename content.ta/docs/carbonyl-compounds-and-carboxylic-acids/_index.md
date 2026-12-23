@@ -1,13 +1,223 @@
 ---
-title: 'கார்போனில் சேர்மங்கள் மற்றும் கார்பாக்சிலிக் அமிலங்கள்'
+title: "கார்போனில் சேர்மங்கள் மற்றும் கார்பாக்சிலிக் அமிலங்கள்"
 categories:
-    - carbonyl-compounds-and-carboxylic-acids
+  - carbonyl-compounds-and-carboxylic-acids
 weight: 12
 tags:
-    - quarterly
-summary: "இந்த அலகு ஆல்டிஹைடுகள், கீட்டோன்கள் மற்றும் கார்பாக்சிலிக் அமிலங்களின் தயாரிப்பு முறைகள், பெயரிடுதல் மற்றும் அவற்றின் வினைவழிமுறைகளை விளக்குகிறது. இதில் கார்பனைல் தொகுதியின் நியூக்ளியோபைலிக் சேர்க்கை வினைகள் மற்றும் ஆல்டால், கேனிசாரோ போன்ற முக்கிய பெயர்வினைகள் விவரிக்கப்படுகின்றன. மேலும், கார்பாக்சிலிக் அமிலங்களின் அமிலத்தன்மை, அவற்றின் வழிப்பொருட்களின் தயாரிப்பு மற்றும் பயன்கள் பற்றியும் கூறப்படுகிறது."
+  - quarterly
+summary: "ஆல்டிஹைடுகள், கீட்டோன்கள் மற்றும் கார்பாக்சிலிக் அமிலங்களின் பெயரிடுதல், தயாரிப்பு முறைகள், கருகவர் சேர்ப்பு வினைகள், கிளமென்சன் மற்றும் உல்ஃப்-கிஷ்னர் ஒடுக்க வினைகள், ஆல்டால், கன்னிசாரோ, பென்சாயின் மற்றும் பெர்கின் போன்ற பெயர்வினைகள், கார்பாக்சிலிக் அமிலங்களின் அமிலத்தன்மை, HVZ வினை மற்றும் அமிலப் பெறுதிகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களுக்கு பெயரிடுதல்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன் களுக்கு பெயரிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf0dd2ac-51d6-45ee-a23d-aa21b147c4ea.mp4"
+    - custom:
+        title: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள்"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - ஆல்டிஹைடுகள் மற்றும் கீட்டோன் களை தயாரித்தல் - ஆல்கஹால்களின் ஆக்ஸிஜனேற்றம் மற்றும் வினைவேக மாற்றியால் ஹைட்ரஜன் நீக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/468cd1a0-7680-11ef-84e7-f744781a2ac5.mp4"
+    - custom:
+        title: "ரோசன்முன்ட் ஒடுக்க வினை"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - ஆல்டிஹைடுகளை தயாரித்தல் - ரோசன் முன்ட் ஒடுக்க வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d488a9c0-7cac-11ef-b470-2fd972d31548.mp4"
+    - custom:
+        title: "ஸ்டீஃபனின் வினை"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - ஆல்டிஹைடுகளை தயாரித்தல் - ஸ்டீஃபனின் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35761e10-7ef7-11ef-8d71-67ab06884fb8.mp4"
+    - custom:
+        title: "சயனைடுகளின் தேர்ந்த ஒடுக்க வினை"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - ஆல்டிஹைடுகளை தயாரித்தல் - சயனைடு களின் தேர்ந்த ஒடுக்க வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5b7fdd20-9a8c-11ef-9ac2-3fa49cbe976d.mp4"
+    - custom:
+        title: "டொலுவீன் மற்றும் அதன் பெறுதிகளின் பக்க சங்கிலி ஆக்சிஜனேற்றம்"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - பென்சால்டிஹைடு தயாரித்தல் - டொலுவீன் மற்றும் அதன் பெறுதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1fda83f0-a591-11ef-a75a-3362ca98577d.mp4"
+    - custom:
+        title: "காட்டர்மான் - கூச் வினை"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - பென்சால்டிஹைடு தயாரித்தல் - காட்டர்மான் -கூச் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8e0e5eb0-acb1-11ef-a3c0-79da1fb80c38.mp4"
+    - custom:
+        title: "டை-ஆல்கைல் காட்மியத்தை பயன்படுத்தி கீட்டோன்களைத் தயாரித்தல்"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - கீட்டோன்களை தயாரித்தல் - கீட்டோன்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f7195a0-c697-11ef-b154-7998e2a66867.mp4"
+    - custom:
+        title: "ஃபீனைல் கீட்டோன்களை தயாரித்தல்"
+        desc: "ஆல்டிகைடுகள் மற்றும் கீட்டோன்களின் பொதுவான தயாரிப்பு முறைகள் - கீட்டோன்களை தயாரித்தல் - ஃபீனைல் கீட்டோன்களை தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0176df20-cf22-11ef-b301-a98469a6b212.mp4"
+    - custom:
+        title: "கருகவர் சேர்ப்பு வினைகள்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - கருகவர் சேர்ப்பு வினைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13f7c030-24bc-11ef-9b82-4517fbd3733c.mp4"
+    - custom:
+        title: "கருகவர் சேர்ப்பு வினைகளின் எடுத்துக்காட்டுகள்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - கருகவர் சேர்ப்பு வினைகள் - HCN சேர்த்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c709ce0-32dd-11ef-a847-b3b48ac303ab.mp4"
+    - custom:
+        title: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் ஆக்சிஜனேற்றம்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஆல்டிஹைடு கள் மற்றும் கீட்டோன்களின் ஆக்சிஜனே ற்றம் - ஆல்டிஹைடு களின் ஆக்ஸிஜனேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9033bb00-bb93-11ee-9153-fd1430b970dc.mp4"
+    - custom:
+        title: "ஆல்கஹால்களாக ஒடுக்கமடைதல்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஒடுக்க வினைகள் - ஆல்கஹால் களாக ஒடுக்கம் அடைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c4d600f6-ba8c-423d-ac43-8f02f2faa313.mp4"
+    - custom:
+        title: "கிளமென்சன் ஒடுக்கம் மற்றும் உல்ஃப் கிஷ்னர் ஒடுக்கம்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஒடுக்க வினைகள் - ஹைட்ரோகார்பனாக ஒடுக்கம் அடைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a631a460-bb90-11ee-9bb8-d94dc859af4f.mp4"
+    - custom:
+        title: "கிளமென்சன் ஒடுக்கம் வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஒடுக்க வினைகள் - ஹைட்ரோகார்பனாக ஒடுக்கம் அடைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b8f0f00-6ebd-11f0-8c49-7f597a6fb9ec.mp4"
+    - custom:
+        title: "உல்ஃப்-கிஷ்னர் ஒடுக்கம் வினன"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஒடுக்க வினைகள் - ஹைட்ரோகார்பனாக ஒடுக்கம் அடைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/099444f0-72be-11f0-9a77-1ffbce441dec.mp4"
+    - custom:
+        title: "பினகால்களாக ஒடுக்கம் அடைதல்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஒடுக்க வினைகள் - பினகால்களாக ஒடுக்கம் அடைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ee1a51e-e54c-406b-9f54-31eadfc0e9c9.mp4"
+    - custom:
+        title: "ஹேலோஃபார்ம் வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஹேலோ ஃபார்ம் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f49d992f-698b-495f-8474-cd72daddd2e7.mp4"
+    - custom:
+        title: "ஆல்டிஹைடு மற்றும் கீட்டோனின் குறுக்க வினைகள்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஆல்கைல் தொகுதி ஈடுபடும் வினைகள் - ஆல்டால் குறுக்க வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/29fccd20-68ca-11ee-b8b6-95772df41720.mp4"
+    - custom:
+        title: "ஆல்டால் குறுக்க வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - ஆல்கைல் தொகுதி ஈடுபடும் வினைகள் - ஆல்டால் குறுக்க வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf63f0c0-3eb9-11ef-8dfc-57c32f49c005.mp4"
+    - custom:
+        title: "கான்னிசரோ வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - பென்சால்டிஹைடின் சில முக்கியமான வினைகள் - கன்னிசாரோ வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3fbd74f0-32f2-11ef-8a9a-87396cb9c817.mp4"
+    - custom:
+        title: "பென்சாயின் குறுக்கம்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - பென்சால்டிஹைடின் சில முக்கியமான வினைகள் - பென்சாயின் குறுக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f1dbe860-ae12-11ef-bb39-99f7e6adae6d.mp4"
+    - custom:
+        title: "பெர்கின் வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - பென்சால்டிஹைடின் சில முக்கியமான வினைகள் - பெர்கின் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/81ae75f0-a591-11ef-a75a-3362ca98577d.mp4"
+    - custom:
+        title: "நோவநெகல் வினை"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - பென்சால்டிஹைடின் சில முக்கியமான வினைகள் - நோவேநஜல் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a5f43bb0-c117-11ef-b4f1-a1d4a1bdc3b8.mp4"
+    - custom:
+        title: "பென்சால்டிஹைடின் எலக்ட்ரான் கவர் பதிலீட்டு வினைகள்"
+        desc: "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் வேதிப் பண்புகள் - பென்சால்டிஹைடின் சில முக்கியமான வினைகள் - பென்சால்டிஹைடின் எலக்ட்ரான் கவர் பதிலீட்டு வினைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f9698a10-d888-11ef-9743-fdce316b01ac.mp4"
+    - custom:
+        title: "ஆல்டிஹைடுகளுக்கான சோதனை மற்றும் ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களின் பயன்கள்"
+        desc: "ஆல்டிஹைடுகளுக்கான சோதனை - ஷிஃப் காரணி சோதனை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cace89d0-eaa9-11ee-b660-d540fe0964c2.mp4"
+    - custom:
+        title: "கார்பாக்சில் தொகுதியின் அமைப்பு"
+        desc: "கார்பாக்சில் தொகுதியின் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c5ebbd0-e7aa-11ef-a4c5-d1008e933cb6.mp4"
+    - custom:
+        title: "எஸ்டரை நீராற்பகுத்தல்"
+        desc: "கார்பாக்சிலிக் அமிலங்களை தயாரிக்கும் முறைகள் - எஸ்டரின் அமில நீராற்பகுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ac18dd80-1e90-11f0-ae12-e9e7104492f4.mp4"
+    - custom:
+        title: "கிரிக்னார்டு வினைபொருளிலிருந்து கார்பாக்சிலிக் அமிலங்களைத் தயாரிக்கும் முறைகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களை தயாரிக்கும் முறைகள் - கிரிக்னார்டு வினைக்காரணியிலிருந்து"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7fb9f600-2b35-11f0-9472-4d6369d99218.mp4"
+    - custom:
+        title: "அசைல்ஹேலைடுகள் மற்றும் அமில நீரிலிகளை நீராற்பகுப்பிலிருந்து கார்பாக்சிலிக் அமிலங்களைத் தயாரிக்கும் முறைகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களை தயாரிக்கும் முறைகள் - அசைல் ஹேலைடுகள் மற்றும் அமில நீரிலிகளை நீராற்பகுத்தல் - அமில குளோரைடு களை நீராற் பகுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8096cab0-896a-11f0-8ec0-75af82cafc0f.mp4"
+    - custom:
+        title: "ஆல்கைல் பென்சீனின் ஆக்சிஜனேற்றத்திலிருந்து கார்பாக்சிலிக் அமிலங்களைத் தயாரிக்கும் முறைகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களை தயாரிக்கும் முறைகள் - ஆல்கைல் பென்சீனின் ஆக்ஸிஜனேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7220ce10-114a-11f0-9d1e-23dbc69009eb.mp4"
+    - custom:
+        title: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - O - H பிணைப்பு பிளவுறும் வினைகள் - உலோகங்களுடன் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99fab4c6-afe1-4286-a35b-b7d0b00857f5.mp4"
+    - custom:
+        title: "எஸ்டராக்கல் வினை"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - C - OH பிணைப்பு பிளவுறும் வினைகள் - ஆல்கஹால் களுடன் வினைகள்(எஸ்டராக்கல்)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3c4625c0-a051-11ef-ac0a-9fc23c98056f.mp4"
+    - custom:
+        title: "–COOH தொகுதி உள்ளடக்கிய வினைகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - COOH தொகுதி ஈடுபடும் வினைகள் - ஒடுக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63337696-4cb5-45af-8cef-f4b37b31e09d.mp4"
+    - custom:
+        title: "கோல்ப் மின்னாற்பகுப்பு கார்பாக்சில் தொகுதி நீக்கம்"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - COOH தொகுதி ஈடுபடும் வினைகள் - கோல்ப் மின்னாற்பகுப்பு கார்பாக்சில் தொகுதி நீக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2e1795b8-1cbd-4617-b964-1dedccacf139.mp4"
+    - custom:
+        title: "HVZ வினை"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - ஹைட்ரோகார்பன் பகுதி பங்கேற்கும் பதிலீட்டு வினைகள் - ஆல்பா ஹேலஜன் ஏற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cecf8190-34a1-11f0-821c-578866044d7b.mp4"
+    - custom:
+        title: "அரோமேட்டிக் கார்பாக்சிலிக் அமிலங்களில் எலக்ட்ரான் கவர் பதிலீட்டு வினைகள்"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் வேதிப் பண்புகள் - ஹைட்ரோகார்பன் பகுதி பங்கேற்கும் பதிலீட்டு வினைகள் - அரோமேட்டிக் கார்பாக்சிலிக் அமிலங்களில் எலக்ட்ரான் கவர் பதிலீட்டு வினைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/23e79c09-c07b-4dd2-95dc-ff538124f125.mp4"
+    - custom:
+        title: "கார்பாக்சிலிக் அமிலங்களின் அமிலத்தன்மை"
+        desc: "கார்பாக்சிலிக் அமிலங்களின் அமிலத்தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c5aa17e0-5fa7-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "கார்பாக்சிலிக் அமில பெறுதிகள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53499e4c-2f67-448d-a6a8-3ac217a13bed.mp4"
+    - custom:
+        title: "அமில குளோரைடு களை தயாரிக்கும் முறைகள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - அமில ஹேலைடுகள் - அமில குளோரைடு களை தயாரிக்கும் முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/119604b5-a8f3-4b94-b606-0b8293d12fa1.mp4"
+    - custom:
+        title: "அமில நீரிலிகளின் தயாரிப்பு முறை றை கள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - அமில நீரிலி - தயாரிப்பு முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb9ed25b-cf41-4367-b833-bb2d1cf3baef.mp4"
+    - custom:
+        title: "கார்பாக்சிலிக் அமில நீரிலிகளின் வே வே தி பண்புகள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - அமில நீரிலி - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6ca0cf6-af6e-4784-956f-84368f29fb2d.mp4"
+    - custom:
+        title: "எஸ்டர்கள் தயாரிக்கும் முறைகள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - எஸ்டர்கள் - தயாரிப்பு முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d7accc2-03d1-4b69-a092-57af11760e1f.mp4"
+    - custom:
+        title: "அமில அமை டுகளின் தயாரிப்பு முறை கள"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - எஸ்டர்கள் - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9ea3de4f-4245-49b1-872d-b0c066d1a27a.mp4"
+    - custom:
+        title: "அமில அமைடுகளின் வேதியியல் பண்புகள்"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - அமில அமைடுகள் - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0a692ea9-3d29-4956-82e7-968ff55c0aaa.mp4"
+    - custom:
+        title: "ஹாஃப்மேன் புரோமமைட் சிதைவு"
+        desc: "கார்பாக்சிலிக் அமில பெறுதிகள் - அமில அமைடுகள் - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3dab1a56-ec32-4688-b3ba-e6eb2d94f763.mp4"
+    - youtube: yHkl_sAEf1g
+    - youtube: OBT3otCRBxg
+    - youtube: yJsOrKly3XQ
+    - youtube: MWii7tL0T84
+  links:
+    - "[Ketone Crush (Functional Group Game) - Interactive Chemistry](https://interactivechemistry.org/IntroPageKetoneCrush/)"
+    - "[Fischer Esterification Reaction Game - Interactive Chemistry](https://interactivechemistry.org/Esterification/)"
+    - "[Ester Molecule Interactive Simulation - JavaLab](https://javalab.org/en/ester/)"
+    - "[3D Carbonyl & Carboxylic Acid Visualizer - MolView](https://molview.org/)"
+    - "[Molecule Polarity (Carbonyl Dipole) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-polarity)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 19: Aldehydes and Ketones: Nucleophilic Addition Reactions"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/19-why-this-chapter"
+    - b2:
+        title: "Organic Chemistry — Chapter 20: Carboxylic Acids and Nitriles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/20-why-this-chapter"
 ---
-
 # கார்பனைல் சேர்மங்களும் கார்பாக்சிலிக் அமிலங்களும் 12
 
 ![](von.png)

@@ -1,15 +1,98 @@
 ---
-title: 'உலோகவியல்'
+title: "உலோகவியல்"
 categories:
-    - metallurgy
+  - metallurgy
 weight: 1
 tags:
-    - mid-term-1
-    - quarterly
-summary: "இந்த அலகு உலோகவியலின் அடிப்படை கோட்பாடுகளை விளக்குகிறது. தாதுக்களிலிருந்து உலோகங்களைப் பிரித்தெடுக்கும் செயல்முறைகள் மற்றும் சுத்திகரிப்பு முறைகள் இதில் அடங்கும். மேலும் கலவைகள் (Alloys) மற்றும் அவற்றின் பயன்பாடுகள் பற்றியும் இது விளக்குகிறது."
+  - mid-term-1
+  - quarterly
+summary: "உலோகவியலின் அடிப்படைக் கோட்பாடுகள், தாதுக்களை அடர்பித்தல் (புவியீர்ப்பு முறை, நுரை மிதப்பு முறை, வேதிக் கழுவுதல், காந்தப் பிரிப்பு முறை), பண்படா உலோகத்தைப் பிரித்தெடுத்தல், எலிங்கம் வரைபடம், மின்வேதித் தத்துவம் (ஹால்-ஹெரால்டு முறை), தூய்மையாக்கல் முறைகள் மற்றும் Al, Zn, Fe, Cu, Au ஆகியவற்றின் பயன்களை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "உலோகவியல் பகுதி 1"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76b8e040-1d88-11ef-982e-f92705a8e9a3.mp4"
+    - custom:
+        title: "புவி ஈர்ப்பு முறை அல்லது ஓடும் நீரில் கழுவுதல்"
+        desc: "தாதுக்களை அடர்பித்தல் - புவி ஈர்ப்பு முறை அல்லது ஓடும் நீரில் கழுவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a9d0630-4b2b-11ef-b675-ff80a4c49c99.mp4"
+    - custom:
+        title: "நுரை மிதப்பு முறை"
+        desc: "தாதுக்களை அடர்பித்தல் - நுரை மிதப்பு முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00914d10-a741-11ef-a163-09d69f6177f0.mp4"
+    - custom:
+        title: "வேதிக் கழுவுதல்"
+        desc: "தாதுக்களை அடர்பித்தல் - வேதிக் கழுவுதல் - சயனைடு வேதிக் கழுவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cf4a9b0-2893-11ef-8046-dbc4dcf32470.mp4"
+    - custom:
+        title: "காந்தப் பிரிப்பு முறை"
+        desc: "தாதுக்களை அடர்பித்தல் - காந்தப் பிரிப்பு முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ec51f80-2716-11ef-8dd6-bf8ed3d7568e.mp4"
+    - custom:
+        title: "வறுத்தல் மற்றும் காற்றில்லாச் சூழலில் வறுத்தல்"
+        desc: "பண்படா உலோகத்தை பிரித்தெடுத்தல் - தாதுக்களை ஆக்சைடுகளாக மாற்றுதல் - வறுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5944e277-0193-4f82-aa70-aa75cb8c31cb.mp4"
+    - custom:
+        title: "எலிங்கம் வரைபடம் மற்றும் பயன்கள்"
+        desc: "உலோகவியலின் வெப்ப இயக்கவியல் தத்துவங்கள் - எலிங்கம் வரைபடம் - எலிங்கம் வரைபடத்திலிருந்து உற்றுநோக்கி உணரப்படுபவை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e0aea590-fc62-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "CC59_எலிங்கம் வரைபடத்திலிருந்து உற்றுநோக்கி உணரப்படுபவை"
+        desc: "உலோகவியலின் வெப்ப இயக்கவியல் தத்துவங்கள் - எலிங்கம் வரைபடம் - எலிங்கம் வரைபடத்திலிருந்து உற்றுநோக்கி உணரப்படுபவை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b7da4be-2c40-4c27-a84c-b026b8c58ff9.mp4"
+    - custom:
+        title: "CC57_எலிங்கம் வரைபடத்தின் பயன்பாடு மற்றும் வரம்புகள்"
+        desc: "உலோகவியலின் வெப்ப இயக்கவியல் தத்துவங்கள் - எலிங்கம் வரைபடத்தின் பயன்பாடு - எலிங்கம் வரைபடத்தின் வரம்புகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed9ee0ab-27e5-4790-8bc2-ae0f3615c146.mp4"
+    - custom:
+        title: "ஹால் ஹெரால்டு முறையில் அலுமினியம் பிரித்தெடுத்தல்"
+        desc: "உலோகவியலின் மின்வேதித் தத்துவங்கள் - ஹால் ஹெரால்டு முறையில் அலுமினியம் பிரித்தெடுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c2f5910-2e46-11ef-89a8-49668561a40a.mp4"
+    - custom:
+        title: "CC43_தூய்மையாக்கும் செயல்முறைகள், Part 1"
+        desc: "தூய்மையாக்கும் செயல்முறைகள் - வாலை வடித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e080da9a-f13b-45ef-99c7-d6701982cad6.mp4"
+    - custom:
+        title: "மின்னாற் தூய்மையாக்கல்"
+        desc: "தூய்மையாக்கும் செயல்முறைகள் - மின்னாற் தூய்மையாக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b647f3f0-9b81-11ef-acfe-639aabd7d09d.mp4"
+    - custom:
+        title: "CC44_தூய்மையாக்கும் செயல்முறைகள், Part 2"
+        desc: "தூய்மையாக்கும் செயல்முறைகள் - மின்னாற் தூய்மையாக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/89a2fe06-7610-451c-9461-af947d2af441.mp4"
+    - custom:
+        title: "புலத் தூய்மையாக்கல்"
+        desc: "தூய்மையாக்கும் செயல்முறைகள் - புலத் தூய்மையாக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b971830-1fea-11ef-b7e8-fb0436446731.mp4"
+    - youtube: 1QEoJgbmY-4
+    - youtube: 7xUKdxk6BCg
+    - youtube: 6P90li2PHfA
+    - youtube: pgX4Xlw0NbM
+  links:
+    - "[Activity Series of Metals Simulation - JavaLab](https://javalab.org/en/activity_series_of_metals/)"
+    - "[Ductility and Malleability of Metals - JavaLab](https://javalab.org/en/ductile_and_malleable_properties_of_pure_metal/)"
+    - "[Electrolysis & Metal Refining Simulation - JavaLab](https://javalab.org/en/electric_plating/)"
+    - "[Electron Transfer & Redox Game - Interactive Chemistry](https://interactivechemistry.org/ElectronTransfer2020/)"
+    - "[Distillation Separation Simulation - JavaLab](https://javalab.org/en/distillation/)"
+  books:
+    - b1:
+        title: "An Introduction to the Chemistry of Metal Extraction"
+        authors:
+          - "Jim Clark"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Block/3_d-Block_Elements/1b_Properties_of_Transition_Metals/Metallurgy/An_Introduction_to_the_Chemistry_of_Metal_Extraction"
+    - b2:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
 ---
-
-
 # அலகு 1
 # உலோகவியல் (Metallurgy)
 

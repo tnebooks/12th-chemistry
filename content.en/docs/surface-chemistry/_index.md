@@ -1,11 +1,75 @@
 ---
-title: 'Surface Chemistry'
+title: "Surface Chemistry"
 categories:
-    - surface-chemistry
+  - surface-chemistry
 weight: 10
-summary: "This unit explains the core concepts of surface chemistry, focusing on adsorption, catalysis, and their respective mechanisms. It describes the classification, preparation, and purification of colloids, along with their characteristic properties like Brownian movement and the Tyndall effect. The unit also highlights coagulation, types of emulsions, and the diverse applications of surface phenomena in daily life."
+summary: "Covers adsorption and absorption, Freundlich and Langmuir isotherms, catalysis (homogeneous, heterogeneous, enzyme, and zeolite catalysis), classification, preparation, purification, and properties of colloids (Tyndall effect, Brownian movement, coagulation), emulsions, and their applications."
+references:
+  videos:
+    - custom:
+        title: "Adsorption And Absorption"
+        desc: "SURFACE CHEMISTRY - INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc0011d0-5de1-11ee-bc48-9bc48d8fc9f5.mp4"
+    - custom:
+        title: "CC65_Adsorption isotherms, Part-1"
+        desc: "Adsorption and Absorption - Adsorption isotherms"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/508e8b54-51d9-432a-b45f-505f1894174f.mp4"
+    - custom:
+        title: "Catalysis"
+        desc: "Catalysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fe559c10-5fa5-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "Theories Of Catalysis"
+        desc: "Catalysis - Theories of Catalysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ff4dd80-bf61-11ee-8c88-afc84a19e8bf.mp4"
+    - custom:
+        title: "Enzyme Catalysis"
+        desc: "Enzyme Catalysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42bf20a0-cbc2-11ee-a20b-03aceb44fc04.mp4"
+    - custom:
+        title: "CC67_Enzyme catalysis"
+        desc: "Enzyme Catalysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37db5545-0e3e-4b10-bafe-494fa3491328.mp4"
+    - custom:
+        title: "Zeolite Catalyst"
+        desc: "Zeolite Catalysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94635ed0-740a-11ef-b15b-cd0328912489.mp4"
+    - custom:
+        title: "Colloids"
+        desc: "Colloid, Dispersion phase and dispersion medium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f13d61c0-cbf2-11ee-ae2d-1d6cb2aca140.mp4"
+    - custom:
+        title: "Emulsions"
+        desc: "Emulsions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/81dbbe60-5de5-11ee-bc48-9bc48d8fc9f5.mp4"
+    - youtube: djIzXvwIz5U
+    - youtube: m_9bpZep1QM
+    - youtube: 3-lfcDyDdtw
+    - youtube: bC_czAL24zY
+  links:
+    - "[Preparation of Sols Virtual Lab - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/preparation-of-sols/)"
+    - "[Tyndall Scattering in Colloidal Systems - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/tyndall-scattering/)"
+    - "[Brownian Motion Interactive Simulation - JavaLab](https://javalab.org/en/brownian_motion/)"
+    - "[Catalytic Effects of Finely Divided Particles - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/catalytic-effects/)"
+    - "[Association Colloids & Micelles Virtual Lab - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/association-colloids/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Section 11.5: Colloids"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/11-5-colloids"
+    - b2:
+        title: "Physical Chemistry — Chapter 31: Solids and Surface Chemistry"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)/31%3A_Solids_and_Surface_Chemistry"
 ---
-
 # 10. SURFACE CHEMISTRY
 
 ![](lang.png)

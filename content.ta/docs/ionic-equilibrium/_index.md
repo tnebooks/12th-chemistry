@@ -1,14 +1,95 @@
 ---
-title: 'அயனி சமநிலை'
+title: "அயனி சமநிலை"
 categories:
-    - ionic-equilibrium
+  - ionic-equilibrium
 weight: 8
 tags:
-    - quarterly
-summary: "இந்த அலகு நீர்வாழ் கரைசல்களில் அயனிச் சமநிலையை விளக்குகிறது, இதில் அமில-காரக் கொள்கைகள் மற்றும் நீரின் தன்னயனியாக்கம் ஆகியவை அடங்கும். இது pH அளவுகோல், ஆஸ்ட்வால்டின் நீர்த்தல் விதி, பொது அயனி விளைவு மற்றும் இடையகக் கரைசல்களின் வழிமுறை ஆகியவற்றை விவரிக்கிறது. மேலும், இந்த அலகு உப்பு நீராற்பகுப்பு மற்றும் கரையாக்கத் திறன் மிகக் குறைந்த உப்புகளின் கரைதிறன் பெருக்கம் ஆகியவற்றை எடுத்துக்காட்டுகிறது."
+  - quarterly
+summary: "அமில-காரக் கொள்கைகள் (அர்ஹீனியஸ், லௌரி-பிரான்ஸ்டெட், லூயிஸ்), அமில-கார வலிமை, நீரின் அயனியாக்கம், pH அளவுகோல், ஆஸ்ட்வால்டின் நீர்த்தல் விதி, பொது அயனி விளைவு, தாங்கல் கரைசல்கள் மற்றும் ஹென்டர்சன்-ஹேசல்பாக் சமன்பாடு, உப்பு நீராற்பகுத்தல் மற்றும் கரைதிறன் பெருக்கம் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "அமிலங்கள் மற்றும் காரங்கள்"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b22205c0-61f5-11ee-97c5-3b4db2c3e61d.mp4"
+    - custom:
+        title: "அமிலங்கள் மற்றும் காரங்கள்"
+        desc: "அமிலங்கள் மற்றும் காரங்கள் - அர்ஹீனியஸ் கொள்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f27cea60-32ef-11ef-a847-b3b48ac303ab.mp4"
+    - custom:
+        title: "அமிலங்கள் மற்றும் காரங்களின் வலிமை"
+        desc: "அமிலங்கள் மற்றும் காரங்களின் வலிமை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1ee8fe40-e378-11ed-8121-537ef5161424.mp4"
+    - custom:
+        title: "நீரின் சுய அயனியாக்கம், pH அளவீடு & pH மற்றும் pOH ஆகியவற்றிற்கிடையே உள்ள தொடர்பு"
+        desc: "நீரின் சுய அயனியாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4744b780-5ddf-11ee-97a5-4f4c2441b396.mp4"
+    - custom:
+        title: "CC45_வலிமை குறைந்த அமிலங்களின் அயனியாதல்"
+        desc: "வலிமை குறைந்த அமிலங்களின் அயனியாதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9847aad6-8441-49b8-86e2-dc961a6a460b.mp4"
+    - custom:
+        title: "பொது அயனி விளைவு"
+        desc: "பொது அயனி விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b57c5bd0-4377-11ef-af1c-cbb707a0def4.mp4"
+    - custom:
+        title: "தாங்கல் செயல்முறை"
+        desc: "தாங்கல் கரைசல் - தாங்கல் செயல்முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5cca8700-ab1e-11ef-9b0e-039edb19e429.mp4"
+    - custom:
+        title: "தாங்கல் திறன் மற்றும் தாங்கல் எண், ஹென்டர்சன் – ஹேசல்பாக் சமன்பாடு"
+        desc: "தாங்கல் கரைசல் - தாங்கல் திறன் மற்றும் தாங்கல் எண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/689a9630-3782-442e-891c-c661d77d2a04.mp4"
+    - custom:
+        title: "உப்பு நீராற்பகுத்தல் - பகுதி 1"
+        desc: "உப்பு நீராற் பகுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6e1bec0-1277-11ee-add1-bf1e8ceecd13.mp4"
+    - custom:
+        title: "உப்பு நீராற்பகுத்தல் - பகுதி 2"
+        desc: "உப்பு நீராற் பகுத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1558e370-3e65-11ee-8baf-4fd198ac07f9.mp4"
+    - custom:
+        title: "CC60_அமிலங்கள் மற்றும் காரங்களின் நடுநிலைப்படுத்தல்"
+        desc: "உப்பு நீராற் பகுத்தல் - வலிமை குறைந்த அமிலம் மற்றும் வலிமை குறைந்த காரத்தின் உப்புகளை நீராற் பகுத்தல் - கரைசலின் pH மதிப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f0b490a2-819c-4317-a8ac-404ee2571c6f.mp4"
+    - custom:
+        title: "CC51_கரைதிறன் பெருக்கம்"
+        desc: "கரைதிறன் பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e22d88a2-5d58-4994-9b3b-66733192e0c3.mp4"
+    - youtube: OP6RKqSp1Xw
+    - youtube: fI3U9T7LigY
+    - youtube: kBzPTEB21Po
+    - youtube: kO-9OajoPZs
+  links:
+    - "[Acid-Base Solutions Simulation - PhET](https://phet.colorado.edu/en/simulations/acid-base-solutions)"
+    - "[pH Scale Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/ph-scale)"
+    - "[Designing a Buffer Solution Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/127)"
+    - "[Solubility and the Common Ion Effect Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/122)"
+    - "[Neutralization Reaction Model - JavaLab](https://javalab.org/en/neutralization_reaction/)"
+    - "[Titration Virtual Lab Game - Interactive Chemistry](https://interactivechemistry.org/Titration2025/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 14: Acid-Base Equilibria"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 17: Additional Aspects of Aqueous Equilibria"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/17%3A_Additional_Aspects_of_Aqueous_Equilibria"
 ---
-
-
 # அயனி சமநிலை 8
 ![](image.png)
 **<center>பீட்டர் ஜோசப் வில்லியம் டீபை</center>**

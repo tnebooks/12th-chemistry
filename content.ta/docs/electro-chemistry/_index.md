@@ -1,13 +1,103 @@
 ---
-title: 'மின்வேதியியல்'
+title: "மின்வேதியியல்"
 categories:
-    - electro-chemistry
+  - electro-chemistry
 weight: 9
 tags:
-    - mid-term-2
-summary: "இந்த அலகு மின்வேதி மின்கலன்கள், மின்கடத்துத்திறன் மற்றும் மின்பகுளிக் கரைசல்களின் கடத்துத்திறனை பாதிக்கும் காரணிகளை விளக்குகிறது. இதில் கோல்ராஷ் விதி, நெர்ன்ஸ்ட் சமன்பாடு, மின்கலன்களின் மின்னியக்கு விசை (emf) மற்றும் பாரடேயின் மின்னாற்பகுப்பு விதிகள் விவரிக்கப்படுகின்றன. மேலும், வணிக ரீதியிலான மின்கலன்கள், எரிபொருள் மின்கலன்கள் மற்றும் உலோக அரிமானம் பற்றியும் கூறப்படுகிறது."
+  - mid-term-2
+summary: "மின்பகுளிக் கரைசலின் கடத்துத்திறன், மோலார் மற்றும் சமான கடத்துத்திறன், கோல்ராஷ் விதி, கால்வானிக் மின்கலன்கள், மின்முனை மின்னழுத்தம், நெர்ன்ஸ்ட் சமன்பாடு, பாரடேயின் மின்னாற்பகுப்பு விதிகள், முதன்மை மற்றும் துணை மின்கலன்கள், எரிபொருள் மின்கலன்கள் மற்றும் உலோக அரிமானத்தை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "மின் வேதியியல் கணக்கீடுகள்-1"
+        desc: "மின் வேதியியல் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/550b6c6e-b789-4000-8dbe-52bf9925e087.mp4"
+    - custom:
+        title: "மின் வேதியியல் கணக்கீடுகள்-2"
+        desc: "மின் வேதியியல் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42cb4efb-2c5d-4662-a791-327df77b181c.mp4"
+    - custom:
+        title: "மின்பகுளிக் கரைசலின் கடத்துத்திறன்"
+        desc: "மின்பகுளிக் கரைசலின் கடத்துத்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7ebeaf0-6711-11ed-b7b5-f724a7f15f2d.mp4"
+    - custom:
+        title: "அயனிக் கரைசல்களின் கடத்துத்திறனை அளவிடல்"
+        desc: "மின்பகுளிக் கரைசலின் கடத்துத்திறன் - அயனிக் கரைசல்களின் கடத்துத்திறனை அளவிடல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5e8d8a10-8e9c-11ed-872c-79318c28e289.mp4"
+    - custom:
+        title: "செறிவுவைப் பொறுத்து மோலார் கடத்துத்திறனில் ஏற்படும் மாற்றம்"
+        desc: "செறிவுவைப் பொறுத்து மோலார் கடத்துத்திறனில் ஏற்படும் மாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3334a570-76e5-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "கோல்ராஷ் விதி மற்றும் கோல்ராஷ் விதியின் பயன்கள்"
+        desc: "செறிவுவைப் பொறுத்து மோலார் கடத்துத்திறனில் ஏற்படும் மாற்றம் - கோல்ராஷ் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa0b00a0-8aa8-11ed-bfc4-6b04cc52403e.mp4"
+    - custom:
+        title: "கால்வானிக் மின்கலன்"
+        desc: "மின்வேதிக் கலன் - கால்வானிக் மின்கலன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c01df570-a30b-11ed-93bb-d98940b68b69.mp4"
+    - custom:
+        title: "மின்னாற்பகுப்பு விளைபொருட்கள்"
+        desc: "மின்வேதிக் கலன் - கால்வானிக் மின்கலன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f753aec-4dc7-456f-9767-6ac37af6d3fe.mp4"
+    - custom:
+        title: "மின்முனை மின்னழுத்தத்தை அளவிடல்"
+        desc: "மின்வேதிக் கலன் - மின்முனை மின்னழுத்தத்தை அளவிடல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbab29a0-b1e6-11ed-8245-2d3053313a2e.mp4"
+    - custom:
+        title: "கலவினைகளின் வெப்ப இயக்கவியல்"
+        desc: "கலவினைகளின் வெப்ப இயக்கவியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf5c2eb0-ac64-11ed-8e17-833c37c89e31.mp4"
+    - custom:
+        title: "நெர்ன்ஸ்ட் சமன்பாடு"
+        desc: "கலவினைகளின் வெப்ப இயக்கவியல் - நெர்ன்ஸ்ட் சமன்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d39c8630-b38b-11ed-b6ea-49e6d0ba152e.mp4"
+    - custom:
+        title: "CC39_மின்னாற்பகுப்பு பற்றிய ஃபாரடேவின் விதிகள்"
+        desc: "கலவினைகளின் வெப்ப இயக்கவியல் - நெர்ன்ஸ்ட் சமன்பாடு - மின்னாற்பகுப்பு பற்றிய பாரடேவின் விதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ea7e8d44-dacf-4913-8b5a-e4aa122b00eb.mp4"
+    - custom:
+        title: "லெக்லாஞ்சே மின்கலன் மற்றும் பாதரச பட்டன் மின்சேமிப்புக் கலம்"
+        desc: "கலவினைகளின் வெப்ப இயக்கவியல் - நெர்ன்ஸ்ட் சமன்பாடு - லெக்லாஞ்சி சேமிப்பு கலன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10485717-afa7-4348-afde-98af542b8c1e.mp4"
+    - custom:
+        title: "லெட் சேமிப்புக் கலன் மற்றும் மின்கலத்தை மின்னேற்றம் செய்தல்"
+        desc: "கலவினைகளின் வெப்ப இயக்கவியல் - நெர்ன்ஸ்ட் சமன்பாடு - துரண மினகலஙகள்:"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/50ea8ac2-8603-4519-8ad5-cbe4d60a053e.mp4"
+    - youtube: ExoR98GwjSs
+    - youtube: 9blB-uMTIAM
+    - youtube: jousNNceCXs
+    - youtube: sLq6DoNwn3g
+  links:
+    - "[Galvanic/Voltaic Cells Simulation - AACT](https://teachchemistry.org/classroom-resources/voltaic-cells)"
+    - "[Battery (Redox & Electrochemical Cell) Simulation - CK-12](https://interactives.ck12.org/simulations/chemistry/redox-reaction/app/index.html)"
+    - "[Chemical Cell (Voltaic & Daniell Cell) Simulation - JavaLab](https://javalab.org/en/chemical_cell/)"
+    - "[Standard Reduction Potentials Simulation - JavaLab](https://javalab.org/en/standard_reduction_potentials/)"
+    - "[Electrolysis of Water & Electroplating Simulation - JavaLab](https://javalab.org/en/electrolysis_of_water/)"
+    - "[Fuel Cell Interactive Simulation - JavaLab](https://javalab.org/en/fuel_cell/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 17: Electrochemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 20: Electrochemistry"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/20%3A_Electrochemistry"
 ---
-
 # 9. மின்வேதியியல்
 ![](s.png)
  **வால்டர் ஹெர்மன் நெர்ஸ்ட்**

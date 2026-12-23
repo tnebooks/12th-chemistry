@@ -1,12 +1,113 @@
 ---
-title: 'p-Block Elements-I'
+title: "p-Block Elements-I"
 categories:
-    - p-block-elements-i
+  - p-block-elements-i
 weight: 2
 tags:
-    - mid-term-1
-    - quarterly
-summary: "This unit introduces the chemistry of p-block elements, focusing on the elements present in groups 13 to 18 of the periodic table. It explains their general electronic configuration, trends in physical and chemical properties, and important compounds. The unit also highlights the unique behavior of these elements due to their valence electron configurations."
+  - mid-term-1
+  - quarterly
+summary: "Covers general trends in p-block elements (electronic configuration, inert pair effect, allotropism) and the chemistry of Group 13 (boron, borax, boric acid, diborane, BF3, AlCl3, alums) and Group 14 elements (allotropes of carbon, CO, CO2, SiCl4, silicones, silicates, and zeolites)."
+references:
+  videos:
+    - custom:
+        title: "General Trends in Properties of p-block elements"
+        desc: "introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6641960-0157-11ee-a274-17c521ebc81c.mp4"
+    - custom:
+        title: "CC42_Inert Pair Effect"
+        desc: "general trends in properties of p- block elements - inert pair effect"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f1553e50-5c50-40ba-bf75-1c4a430a034c.mp4"
+    - custom:
+        title: "Physical properties of group 13 elements"
+        desc: "group 13 (Boron group) elements - physical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f9c3b70f-5e0c-49e3-b29f-b5ca3f5c1be6.mp4"
+    - custom:
+        title: "Chemical Properties of Boron"
+        desc: "group 13 (Boron group) elements - chemical properties of boron"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b309b362-eb21-4c69-b426-15ecbdeaf0c0.mp4"
+    - custom:
+        title: "Borax and Boric acid"
+        desc: "group 13 (Boron group) elements - Borax Na2 B4 O7.10 H2O - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9db140e8-b4a7-4c09-8850-72a0e03053ef.mp4"
+    - custom:
+        title: "CC40_Borax - preparation, properties and uses"
+        desc: "group 13 (Boron group) elements - Borax Na2 B4 O7.10 H2O - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/677dd2fe-47fe-4957-a0a0-8153db67358b.mp4"
+    - custom:
+        title: "Structure of Diborane"
+        desc: "group 13 (Boron group) elements - diborane - structure of diborane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52a543c0-2fc5-11ef-80f4-cffaf4ff1561.mp4"
+    - custom:
+        title: "Boron trifluoride"
+        desc: "group 13 (Boron group) elements - boron trifluoride - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e641b4c-fceb-4bfe-a692-682c8d2482ed.mp4"
+    - custom:
+        title: "Aluminium chloride"
+        desc: "group 13 (Boron group) elements - aluminium chloride - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/302a64dd-3db0-40f4-b340-d48983aa801c.mp4"
+    - custom:
+        title: "Alums"
+        desc: "group 13 (Boron group) elements - Alums - examples"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/268765bd-e063-489c-b974-bc948b8c03e6.mp4"
+    - custom:
+        title: "Structure of Fullerenes"
+        desc: "group 14 (Carbon group) elements - allotropes of carbon - fullerenes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc0299d0-2f01-11ef-a607-672cb8655475.mp4"
+    - custom:
+        title: "Structure of carbon nanotube and Graphene"
+        desc: "group 14 (Carbon group) elements - allotropes of carbon - carbon nanotubes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b3a11bb0-2fb9-11ef-bdde-f3f377dfe60f.mp4"
+    - custom:
+        title: "Fischer Tropsch synthesis and uses of Carbon monoxide"
+        desc: "group 14 (Carbon group) elements - carbon monoxide(CO) - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9503c5c-ea77-4ead-89d1-f98fd9b26f47.mp4"
+    - custom:
+        title: "Properties of Carbon monoxide"
+        desc: "group 14 (Carbon group) elements - carbon monoxide(CO) - properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ea397a1d-5759-4681-b734-1565efdf062a.mp4"
+    - custom:
+        title: "Silicon Tetrachloride"
+        desc: "group 14 (Carbon group) elements - silicon tetrachloride - preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7bfe346f-cbfe-417c-b501-b3a26ea95796.mp4"
+    - custom:
+        title: "structure of silicones"
+        desc: "group 14 (Carbon group) elements - silicones - types of silicones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/44201e90-31fc-11ef-bf41-7b5525550ae6.mp4"
+    - custom:
+        title: "Silicates"
+        desc: "group 14 (Carbon group) elements - silicates - types of silicates"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dafac8e4-2011-452e-bdcb-67e07379c2e0.mp4"
+    - custom:
+        title: "Zeolites"
+        desc: "group 14 (Carbon group) elements - Zeolites"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b3e6b04-0e4b-42ff-8c75-a1b1f0c82666.mp4"
+    - youtube: 1bpYfRFYBZ8
+    - youtube: K_tusujj7gE
+    - youtube: BNAZO1FplaQ
+    - youtube: ryNQBxmcOu8
+  links:
+    - "[Periodic Trends Interactive Simulation - AACT](https://teachchemistry.org/classroom-resources/periodic-trends-simulation)"
+    - "[Interactive Periodic Table - Ptable](https://ptable.com/)"
+    - "[Covalent Bonding Lewis Dots Game - Interactive Chemistry](https://interactivechemistry.org/2-DMolecularModels/)"
+    - "[Molecule Shapes (VSEPR) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[3D Molecular Structures & Allotropes Viewer - MolView](https://molview.org/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+    - b2:
+        title: "Descriptive Chemistry — p-Block Elements"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Block/2_p-Block_Elements"
 ---
 # 2. p-Block Elements-I
 

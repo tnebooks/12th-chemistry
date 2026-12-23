@@ -1,14 +1,107 @@
 ---
-title: 'வேதியியல் இயக்கவியல்'
+title: "வேதியியல் இயக்கவியல்"
 categories:
-    - chemical-kinetics
+  - chemical-kinetics
 weight: 7
 tags:
-    - mid-term-1
-    - quarterly
-summary: "இந்த அலகு வேதிவினைகளின் வேகம் மற்றும் வினையின் வேகத்தை பாதிக்கும் காரணிகளான செறிவு, வெப்பநிலை மற்றும் வினையூக்கி ஆகியவற்றை விளக்குகிறது. இதில் பூஜ்ஜிய மற்றும் முதல் வகை வினைகளின் தொகைப்படுத்தப்பட்ட வேகச் சமன்பாடுகள், வினையின் அரைவாழ்வுக் காலம் மற்றும் போலி முதல் வகை வினைகள் விவரிக்கப்படுகின்றன. மேலும், வினைகளின் மோதல் கொள்கை மற்றும் கிளர்வு ஆற்றலின் மீது வெப்பநிலையின் தாக்கம் பற்றியும் கூறப்படுகிறது."
+  - mid-term-1
+  - quarterly
+summary: "வேதிவினைகளின் வேகம், வேக விதி மற்றும் வினைவேக மாறிலி, வினைவகை மற்றும் மூலக்கூறு எண், பூஜ்ஜிய மற்றும் முதல் வகை வினைகளின் தொகைப்படுத்தப்பட்ட வேகச் சமன்பாடுகள், போலி முதல் வகை வினைகள், அரைவாழ்காலம், மோதல் கொள்கை, அர்ஹீனியஸ் சமன்பாடு மற்றும் வினைவேகத்தைப் பாதிக்கும் காரணிகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "ஒரு வேதிவினையின் வினை வேகம்"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b4169020-f8b5-11ed-bb2c-83aa0d335f10.mp4"
+    - custom:
+        title: "வேக விதி மற்றும் வினைவேக மாறிலி"
+        desc: "வேக விதி மற்றும் வினைவேக மாறிலி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4a4b24d0-e6ae-11ed-ad60-49601203791f.mp4"
+    - custom:
+        title: "மூலக்கூறு எண்"
+        desc: "மூலக்கூறு எண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54a8b280-f982-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "வேதிவினை வேகவியல் பகுதி 3"
+        desc: "மூலக்கூறு எண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f66d2aa0-6142-11ef-8294-a78ab813806a.mp4"
+    - custom:
+        title: "தொகைப்படுத்தப்பட்ட வினைவேகச் சமன்பாடுகள்"
+        desc: "தொகைப் படுத்தப்பட்ட வினைவேகச் சமன்பாடுகள் - முதல் வகை வினைக்கான தொகைப்படுத்தப்பட்ட சமன்பாடு - போலி முதல் வகை வினைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d64ae290-f982-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "வேதிவினை வேகவியல் பகுதி 4"
+        desc: "தொகைப் படுத்தப்பட்ட வினைவேகச் சமன்பாடுகள் - முதல் வகை வினைக்கான தொகைப்படுத்தப்பட்ட சமன்பாடு - போலி முதல் வகை வினைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dea0c9b0-64f1-11ef-9e46-7b1e0c9b198f.mp4"
+    - custom:
+        title: "ஒரு வினையின் அரைவாழ்காலம்"
+        desc: "ஒரு வினையின் அரைவாழ்காலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99387f30-f9ef-11ed-8978-edf8d7791433.mp4"
+    - custom:
+        title: "மோதல் கொள்கை"
+        desc: "மோதல் கொள்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf7e6700-2ee9-11ef-872b-0752e34ea44e.mp4"
+    - custom:
+        title: "மோதல் கொள்கை"
+        desc: "மோதல் கொள்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a7b165d0-663b-11f0-9e6f-bf7e74216df3.mp4"
+    - custom:
+        title: "அர்ஹீனியஸ் சமன்பாடு - வினைவேகத்தின் மீது வெப்பநிலையின் விளைவு"
+        desc: "அர்ஹீனியஸ் சமன்பாடு – வினைவேகத்தின் மீது வெப்பநிலையின் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b614ce20-739a-11f0-a126-45ec1c308f3c.mp4"
+    - custom:
+        title: "வினைவேகத்தை பாதிக்கும் காரணிகள்"
+        desc: "வினைவேகத்தை பாதிக்கும் காரணிகள் - வினைபடு பொருட்களின் நிலைமை மற்றும் இயைபு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6030310-3542-11ef-8bf9-bb83f2ee6a66.mp4"
+    - custom:
+        title: "வினைபடு பொருட்களின் நிலைமை மற்றும் இயைபு"
+        desc: "வினைவேகத்தை பாதிக்கும் காரணிகள் - வினைபடு பொருட்களின் நிலைமை மற்றும் இயைபு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/15ed4712-4ec9-4bcc-8dde-62d7e519a1d9.mp4"
+    - custom:
+        title: "வினைபடு பொருட்களின் செறிவு மற்றும் வினையின் வெப்பநிலை"
+        desc: "வினைவேகத்தை பாதிக்கும் காரணிகள் - வினைபடு பொருட்களின் செறிவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0990139c-802c-4130-8e1e-58147dfb5aa2.mp4"
+    - custom:
+        title: "வினைபொருளின் புறப்பரப்பளவினால் ஏற்படும் விளைவு"
+        desc: "வினைவேகத்தை பாதிக்கும் காரணிகள் - வினைபொருளின் புறப்பரப்பளவினால் ஏற்படும் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67d5c1c0-534b-11f0-a3b3-979c48e488cb.mp4"
+    - custom:
+        title: "வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
+        desc: "வினைவேகத்தை பாதிக்கும் காரணிகள் - வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00711f50-4011-11ef-a3ce-5bf023dd0704.mp4"
+    - youtube: oh4L2gcI5ds
+    - youtube: 7I0Xg92_eA4
+    - youtube: 1iAxhc6EflI
+    - youtube: 16fFjAcxJSc
+  links:
+    - "[Reactions & Rates (Collision Theory) Simulation - PhET](https://phet.colorado.edu/en/simulations/reactions-and-rates)"
+    - "[Reaction Rates Simulation - AACT](https://teachchemistry.org/classroom-resources/reaction-rates-simulation)"
+    - "[Temperature and Reaction Rate Simulation - JavaLab](https://javalab.org/en/temperature_and_reaction_rate/)"
+    - "[Reaction Rate of Solution Simulation - JavaLab](https://javalab.org/en/reaction_rate_of_solution/)"
+    - "[Catalysis (Sucrose Hydrolysis) Interactive Game - Interactive Chemistry](https://interactivechemistry.org/Catalysis/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 12: Kinetics"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 14: Chemical Kinetics"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/14%3A_Chemical_Kinetics"
 ---
-
 # வேதியியல் இயக்கவியல் 7
 
 ## கற்றல் நோக்கங்கள்

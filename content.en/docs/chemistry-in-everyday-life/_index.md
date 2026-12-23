@@ -1,11 +1,49 @@
 ---
-title: 'Chemistry in Everyday Life'
+title: "Chemistry in Everyday Life"
 categories:
-    - chemistry-in-everyday-life
+  - chemistry-in-everyday-life
 weight: 15
-summary: "This unit explains the vital importance of chemistry in daily life, focusing on the roles of medicines, food additives, and cleansing agents. It describes the classification of drugs, drug-target interactions, and their therapeutic mechanisms in the human body. The unit also highlights food preservatives, artificial sweeteners, and the chemical composition and cleansing action of soaps and detergents."
+summary: "Covers chemistry in daily life, including drugs and drug-target interactions (analgesics, antibiotics, antiseptics), food additives (preservatives, antioxidants, artificial sweeteners), cleansing agents (soaps and detergents), and polymers (addition and condensation polymerisation, rubbers, and biodegradable polymers)."
+references:
+  videos:
+    - custom:
+        title: "FOOD ADDITIVES"
+        desc: "Food additives"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ba7b3410-abed-11ef-a060-370cc6297af3.mp4"
+    - custom:
+        title: "Classification of Polymers and Addition polymerisation"
+        desc: "Polymers - Classification of Polymers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c49b266-ce00-4e41-bd7f-cd2f57a81b3e.mp4"
+    - custom:
+        title: "Preparation of Bakelite, Melamine formaldehyde and Urea formaldehyde"
+        desc: "Polymers - Preparation of some important addition polymers - Preparation of Bakelite"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d615e2ff-a578-44f7-a2bc-c6cf8ad5388b.mp4"
+    - youtube: J3E0Gav45Kw
+    - youtube: ZJU34yTJL4M
+    - youtube: 2PHrJKbykVI
+    - youtube: rHxxLYzJ8Sw
+  links:
+    - "[Addition Polymerization Simulation - JavaLab](https://javalab.org/en/addition_polymerization/)"
+    - "[Surface Tension Lowering by Soaps/Detergents - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/surface-tension-lowering/)"
+    - "[Association Colloids (Micelle Cleansing Action) - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/association-colloids/)"
+    - "[Solvation Hero (Solubility & Drug Interactions) - Interactive Chemistry](https://interactivechemistry.org/SolvationHero6/)"
+    - "[3D Drug & Polymer Structure Explorer - MolView](https://molview.org/)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 31: Synthetic Polymers"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/31-why-this-chapter"
+    - b2:
+        title: "Chemistry for Changing Times — Chapter 18: Drugs (and Food & Polymers)"
+        authors:
+          - "John W. Hill"
+          - "Terry W. McCreary"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/18%3A_Drugs"
 ---
-
 # 15. CHEMISTRY IN EVERYDAY LIFE
 
 ![](vladimir.png)

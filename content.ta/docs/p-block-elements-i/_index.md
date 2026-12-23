@@ -1,15 +1,114 @@
 ---
-title: 'p-தொகுதி தனிமங்கள்- I'
+title: "p-தொகுதி தனிமங்கள்- I"
 categories:
-    - p-block-elements-i
+  - p-block-elements-i
 weight: 2
 tags:
-    - mid-term-1
-    - quarterly
-summary: "இந்த அலகு p-பிளாக் மூலக்கூறுகளின் வேதியியலை அறிமுகப்படுத்துகிறது. இது அட்டவணையின் 13 முதல் 18 குழுக்களில் உள்ள மூலக்கூறுகளின் மின்னணு அமைப்பு மற்றும் பண்புகளின் மாற்றங்களை விளக்குகிறது. மேலும் இம்மூலக்கூறுகளின் முக்கிய சேர்மங்கள் மற்றும் தனித்துவமான நடத்தை பற்றியும் விவரிக்கிறது."
+  - mid-term-1
+  - quarterly
+summary: "p-தொகுதி தனிமங்களின் பொதுவான பண்புகள் (மந்த இணை விளைவு, புறவேற்றுமை வடிவங்கள்), தொகுதி 13 தனிமங்கள் (போரான், போராக்ஸ், போரிக் அமிலம், டைபோரேன், BF3, AlCl3, படிகாரங்கள்) மற்றும் தொகுதி 14 தனிமங்களின் (கார்பனின் புறவேற்றுமை வடிவங்கள், CO, CO2, SiCl4, சிலிக்கோன்கள், சிலிக்கேட்டுகள், ஜியோலைட்டுகள்) வேதியியலை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "p - தொகுதி தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்கு"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6641960-0157-11ee-a274-17c521ebc81c.mp4"
+    - custom:
+        title: "CC42_மந்த இணை விளைவு"
+        desc: "p-தொகுதி தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்கு - மந்த இணை விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f1553e50-5c50-40ba-bf75-1c4a430a034c.mp4"
+    - custom:
+        title: "13 ஆம் தொகுதி தனிமங்களின் இயற் பண்புகள்"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - இயற் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f9c3b70f-5e0c-49e3-b29f-b5ca3f5c1be6.mp4"
+    - custom:
+        title: "போரானின் வேதிப் பண்புகள்"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - போரானின் வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b309b362-eb21-4c69-b426-15ecbdeaf0c0.mp4"
+    - custom:
+        title: "போராக்ஸ் மற்றும் போரிக் அமிலம்"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - போராக்ஸ் Na2 B4 O7.10 H2O - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9db140e8-b4a7-4c09-8850-72a0e03053ef.mp4"
+    - custom:
+        title: "CC40_போராக்ஸ் - தயாரித்தல், பண்புகள் மற்றும் பயன்கள்"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - போராக்ஸ் Na2 B4 O7.10 H2O - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/677dd2fe-47fe-4957-a0a0-8153db67358b.mp4"
+    - custom:
+        title: "டைபோரேனின் வடிவமைப்பு"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - டைபோரேன் - டைபோரேன் வடிவமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52a543c0-2fc5-11ef-80f4-cffaf4ff1561.mp4"
+    - custom:
+        title: "போரான் ட்ரைபுளோரைடு"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - போரான் டிரைபுளுரைடு - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e641b4c-fceb-4bfe-a692-682c8d2482ed.mp4"
+    - custom:
+        title: "அலுமினியம் குளோரைடு"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - அலுமினியம் குளோரைடு - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/302a64dd-3db0-40f4-b340-d48983aa801c.mp4"
+    - custom:
+        title: "படிகாரங்கள்"
+        desc: "தொகுதி 13 (போரான் தொகுதி) தனிமங்கள் - படிகாரங்கள் - எடுத்துக்காட்டுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/268765bd-e063-489c-b974-bc948b8c03e6.mp4"
+    - custom:
+        title: "ஃபுல்லரீன்களின் வடிவமைப்பு"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - கார்பனின் புற வேற்றுமை வடிவங்கள் - ஃபுல்லரீன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc0299d0-2f01-11ef-a607-672cb8655475.mp4"
+    - custom:
+        title: "கார்பன் நானோகுழாய்கள் மற்றும் கிராஃபீனின் வடிவங்கள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - கார்பனின் புற வேற்றுமை வடிவங்கள் - கார்பன் நானோகுழாய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b3a11bb0-2fb9-11ef-bdde-f3f377dfe60f.mp4"
+    - custom:
+        title: "பிஷ்ஷர் ட்ரோப்ஷ் தொகுப்பு மற்றும் கார்பன் மோனாக்சைடின் பயன்கள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - கார்பன் மோனாக்சைடு(CO) - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9503c5c-ea77-4ead-89d1-f98fd9b26f47.mp4"
+    - custom:
+        title: "கார்பன் மோனாக்சைடின் பண்புகள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - கார்பன் மோனாக்சைடு(CO) - பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ea397a1d-5759-4681-b734-1565efdf062a.mp4"
+    - custom:
+        title: "சிலிக்கான் டெட்ரா குளோரைடு"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - சிலிக்கான் டெட்ரா குளோரைடு - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7bfe346f-cbfe-417c-b501-b3a26ea95796.mp4"
+    - custom:
+        title: "சிலிக்கோன்களின் வடிவங்கள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - சிலிக்கோன்கள் - சிலிக்கோன்களின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/44201e90-31fc-11ef-bf41-7b5525550ae6.mp4"
+    - custom:
+        title: "சிலிக்கேட்டுகள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - சிலிக்கேட்டுகள் - சிலிக்கேட்டுகளின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dafac8e4-2011-452e-bdcb-67e07379c2e0.mp4"
+    - custom:
+        title: "ஜியோலைட்டுகள்"
+        desc: "தொகுதி 14 ( கார்பன் தொகுதி) தனிமங்கள் - ஜியோ லைட்டுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b3e6b04-0e4b-42ff-8c75-a1b1f0c82666.mp4"
+    - youtube: 1bpYfRFYBZ8
+    - youtube: K_tusujj7gE
+    - youtube: BNAZO1FplaQ
+    - youtube: ryNQBxmcOu8
+  links:
+    - "[Periodic Trends Interactive Simulation - AACT](https://teachchemistry.org/classroom-resources/periodic-trends-simulation)"
+    - "[Interactive Periodic Table - Ptable](https://ptable.com/)"
+    - "[Covalent Bonding Lewis Dots Game - Interactive Chemistry](https://interactivechemistry.org/2-DMolecularModels/)"
+    - "[Molecule Shapes (VSEPR) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[3D Molecular Structures & Allotropes Viewer - MolView](https://molview.org/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+    - b2:
+        title: "Descriptive Chemistry — p-Block Elements"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Block/2_p-Block_Elements"
 ---
-
-
 # அலகு 2
 # **p-தொகுதி தனிமங்கள் - I**
 

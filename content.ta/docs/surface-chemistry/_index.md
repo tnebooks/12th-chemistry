@@ -1,11 +1,75 @@
 ---
-title: 'புறப்பரப்பு வேதியியல்'
+title: "புறப்பரப்பு வேதியியல்"
 categories:
-    - surface-chemistry
+  - surface-chemistry
 weight: 10
-summary: "இந்த அலகு பரப்பு வேதியியலின் முக்கிய நிகழ்வுகளான புறப்பரப்புக் கவர்தல், வினையூக்கம் மற்றும் அவற்றின் வழிமுறைகளை விளக்குகிறது. இதில் கூழ்மங்களின் வகைகள், அவற்றைத் தயாரிக்கும் முறைகள், தூய்மையாக்குதல் மற்றும் பிரவுனியன் இயக்கம், டின்டால் விளைவு போன்ற பண்புகள் விவரிக்கப்படுகின்றன. மேலும், கூழ்மங்களின் திரளுதல், பால்மங்களின் வகைகள் மற்றும் அன்றாட வாழ்வில் அவற்றின் பயன்பாடுகள் பற்றியும் கூறப்படுகிறது."
+summary: "புறப்பரப்புக் கவர்தல் மற்றும் உறிஞ்சுதல், பரப்பு கவர்தல் சமவெப்பக் கோடுகள், வினைவேக மாற்றம் (நொதி மற்றும் ஜியோலைட் வினைவேக மாற்றம்), கூழ்மங்களின் வகைப்பாடு, தயாரித்தல், தூய்மையாக்குதல் மற்றும் பண்புகள் (டின்டால் விளைவு, பிரவுனியன் இயக்கம், திரளுதல்), பால்மங்கள் மற்றும் அவற்றின் பயன்பாடுகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "பரப்பு கவர்தல் மற்றும் உறிஞ்சுதல்"
+        desc: "பரப்பு கவர்தல் மற்றும் உறிஞ்சுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc0011d0-5de1-11ee-bc48-9bc48d8fc9f5.mp4"
+    - custom:
+        title: "CC65_பரப்பு கவர்தல் சமவெப்பக் கோடுகள், பகுதி-1"
+        desc: "பரப்பு கவர்தல் மற்றும் உறிஞ்சுதல் - பரப்பு கவர்தல்சமவெப்பக் கோடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/508e8b54-51d9-432a-b45f-505f1894174f.mp4"
+    - custom:
+        title: "வினைவேக மாற்றம்"
+        desc: "வினைவேகமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fe559c10-5fa5-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "வினைவேக மாற்றக் கொள்கைகள்"
+        desc: "வினைவேகமாற்றம் - வினைவேக மாற்றக் கொள்கைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ff4dd80-bf61-11ee-8c88-afc84a19e8bf.mp4"
+    - custom:
+        title: "நொதி வினைவேக மாற்றம்"
+        desc: "நொதி வினைவேக மாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42bf20a0-cbc2-11ee-a20b-03aceb44fc04.mp4"
+    - custom:
+        title: "CC67_நொதி வினைவேக மாற்றம்"
+        desc: "நொதி வினைவேக மாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37db5545-0e3e-4b10-bafe-494fa3491328.mp4"
+    - custom:
+        title: "ஜியோலைட் வினைவேக மாற்றம்"
+        desc: "நொதி வினைவேக மாற்றம் - ஜியோலைட் வினைவேக மாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94635ed0-740a-11ef-b15b-cd0328912489.mp4"
+    - custom:
+        title: "கூழ்மங்கள்"
+        desc: "கூழ்மம், பிரிகைநிலைமை மற்றும் பிரிகை ஊடகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f13d61c0-cbf2-11ee-ae2d-1d6cb2aca140.mp4"
+    - custom:
+        title: "பால்மங்கள்"
+        desc: "பால்மங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/81dbbe60-5de5-11ee-bc48-9bc48d8fc9f5.mp4"
+    - youtube: djIzXvwIz5U
+    - youtube: m_9bpZep1QM
+    - youtube: 3-lfcDyDdtw
+    - youtube: bC_czAL24zY
+  links:
+    - "[Preparation of Sols Virtual Lab - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/preparation-of-sols/)"
+    - "[Tyndall Scattering in Colloidal Systems - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/tyndall-scattering/)"
+    - "[Brownian Motion Interactive Simulation - JavaLab](https://javalab.org/en/brownian_motion/)"
+    - "[Catalytic Effects of Finely Divided Particles - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/catalytic-effects/)"
+    - "[Association Colloids & Micelles Virtual Lab - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/association-colloids/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Section 11.5: Colloids"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/11-5-colloids"
+    - b2:
+        title: "Physical Chemistry — Chapter 31: Solids and Surface Chemistry"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_(LibreTexts)/31%3A_Solids_and_Surface_Chemistry"
 ---
-
 ![இர்விங் லாங்மியேர்](image-17.png)
 இர்விங் லாங்மியேர் என்பவர் அமெரிக்க நாட்டைச் சேர்ந்த ஒரு வேதியியல் மற்றும் இயற்பியல் அறிஞர் ஆவார். அவர்  புறப்பரப்பு வேதியியலில் அவர் ஆற்றிய பங்கிற்காக வேதியியலுக்கான நோபல் பரிசினை 1932 ஆம் ஆண்டு பெற்றார். அவர் அணு அமைப்பின் ஒரு மைய வட்டக் கொள்கையினை அளித்தார். உலோகங்களில் பற்ற வைத்தலில் ஹைட்ரஜனின் பயன் மற்றும் வாயு நிரப்பப்பட்ட ஒளிர் விளக்குகளை அவர் கண்டறிந்தார். நியூமெக்சிகோவில் செகோரோவிற்கு அருகில் அமைந்துள்ள ஆராய்ச்சி நிறுவனம் அவரைப் பெருமைபடுத்தும் வண்ணம் அவர் பெயரால் அழைக்கப்படுகிறது. லாங்க்மயர் மற்றும் டாங்ஸ் அவர்களால் கண்டறியப்பட்ட பிளாஸ்மாவிலிருக்கும் எலக்ட்ரான் அடர்வு அலைகள் லாங்மேய ர் அலைகள் என அறியப்படுகின்றன.
 

@@ -4,10 +4,110 @@ categories:
   - coordination-chemistry
 weight: 5
 tags:
-    - mid-term-2
-summary: "This unit explains the chemistry of coordination compounds, focusing on their nomenclature, structures, and Werner's theory. It describes Valence Bond Theory (VBT) and Crystal Field Theory (CFT) to understand the bonding, magnetic properties, and distinct colors of these complexes. The unit also highlights isomerism, stability, and the vital importance of coordination compounds in biological systems."
+  - mid-term-2
+summary: "Covers coordination compounds and double salts, Werner's theory, IUPAC nomenclature, structural and stereoisomerism, Valence Bond Theory (VBT), Crystal Field Theory (CFT), metal carbonyls, stability constants, and applications of coordination complexes in biological and industrial systems."
+references:
+  videos:
+    - custom:
+        title: "Coordination Compounds & Double Salts"
+        desc: "Coordination compounds and double salts"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85544180-8e9b-11ed-872c-79318c28e289.mp4"
+    - custom:
+        title: "Coordination Compounds & Double Salts"
+        desc: "Werner's theory of coordination compounds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6a576f80-8aa7-11ed-bfc4-6b04cc52403e.mp4"
+    - custom:
+        title: "Definition of Important terms pertaining to coordination compounds"
+        desc: "Definition of important terms pertaining to co-ordination compounds - Coordination entity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e807e40-fc65-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "Nomenclature of coordination compounds"
+        desc: "Nomenclature of coordination compounds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/221e6360-8a5a-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "Isomerism in Coordination compounds - Part 1"
+        desc: "Isomerism in coordination compounds - Structural isomers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/878a3a60-5f32-11ed-9c23-1b58564ac46b.mp4"
+    - custom:
+        title: "Isomerism of Coordination compounds - Part 2"
+        desc: "Isomerism in coordination compounds - Structural isomers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6bc04840-670e-11ed-8b22-65fad9cf79c1.mp4"
+    - custom:
+        title: "CC5_Optical Isomerism"
+        desc: "Isomerism in coordination compounds - Optical Isomerism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2530eef0-b773-11ee-9777-79b53289b378.mp4"
+    - custom:
+        title: "CC6_Optical Isomerism"
+        desc: "Isomerism in coordination compounds - Optical Isomerism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/698996a0-bb70-11ee-bc68-49ddde87a70a.mp4"
+    - custom:
+        title: "Valence bond theory"
+        desc: "Theories of coordination compound - Valecy Bond Theory - Main assumptions of VBT"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9b3a512b-42d4-4e3b-84f8-c9f819036b24.mp4"
+    - custom:
+        title: "CC1_Crystal Field Theory"
+        desc: "Theories of coordination compound - Crystal Field Theory"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3ced8430-4280-11ee-aa4f-2f2e03f0dae1.mp4"
+    - custom:
+        title: "CC7_Crystal Field splitting in Octahedral complexes"
+        desc: "Theories of coordination compound - Crystal Field Theory - Crystal Field splitting in Octahedral complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eadb0c20-c1a6-11ee-8630-cd2a35e5e12d.mp4"
+    - custom:
+        title: "CC8_Crystal Field splitting in Tetrahedral complexes"
+        desc: "Theories of coordination compound - Crystal Field Theory - Crystal Field splitting in Tetrahedral complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4e91af0-c187-11ee-820a-cb5f94c676b4.mp4"
+    - custom:
+        title: "CC9_Crystal Field splitting Energy and Nature of Ligands"
+        desc: "Theories of coordination compound - Crystal Field Theory - Crystal Field splitting Energy and Nature of Ligands"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806cb5d0-c5b3-11ee-9e4e-11cc445e599f.mp4"
+    - custom:
+        title: "CC11_Crystal Field splitting Energy and Nature of Ligands"
+        desc: "Theories of coordination compound - Crystal Field Theory - Crystal Field splitting Energy and Nature of Ligands"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e929380-e771-11ee-90d4-f9a2b44e0180.mp4"
+    - custom:
+        title: "CC10_Distribution of d electrons in octahedral complexes"
+        desc: "Theories of coordination compound - Crystal Field Theory - Distribution of d electrons in octahedral complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6452200-cd8e-11ee-85a3-a52fcff4eb1d.mp4"
+    - custom:
+        title: "Distribution of d electrons in octahedral complexes"
+        desc: "Theories of coordination compound - Crystal Field Theory - Distribution of d electrons in octahedral complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4faf4d70-8e19-11ef-922b-47035f476914.mp4"
+    - custom:
+        title: "Stability of Metal Complexes"
+        desc: "Stability of metal complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/69c0b9a0-670c-11ed-8b22-65fad9cf79c1.mp4"
+    - custom:
+        title: "Importance and applications of coordination complexes"
+        desc: "Importance and applications of coordination complexes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/971ae940-173a-11ef-aa1a-89eaab4763c0.mp4"
+    - youtube: igyKR_NwD78
+    - youtube: yeNtqjE0dJw
+    - youtube: KoavESyfFGI
+    - youtube: V1WSesBeURw
+  links:
+    - "[Metal-Ligand Binding Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/123)"
+    - "[Molecule Shapes (Octahedral & Tetrahedral Geometry) - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[3D Molecular & Complex Structure Viewer - MolView](https://molview.org/)"
+    - "[Periodic Table & Transition Metal Orbitals - Ptable](https://ptable.com/)"
+    - "[Virtual Lab Stockroom (Complex Ion Equilibria) - ChemCollective](https://chemcollective.org/vlab)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 19: Transition Metals and Coordination Chemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/19-introduction"
+    - b2:
+        title: "Coordination Chemistry — Supplemental Modules"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry"
 ---
-
 ![Alfred Werner (1866 –1919)](werner.png)
 
 

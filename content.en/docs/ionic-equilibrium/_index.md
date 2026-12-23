@@ -1,13 +1,95 @@
 ---
-title: 'Ionic Equilibrium'
+title: "Ionic Equilibrium"
 categories:
-    - ionic-equilibrium
+  - ionic-equilibrium
 weight: 8
 tags:
-    - quarterly
-summary: "This unit explains ionic equilibrium in aqueous solutions, including acid-base theories and the self-ionization of water. It describes the pH scale, Ostwald's dilution law, the common ion effect, and the mechanism of buffer solutions. The unit also highlights salt hydrolysis and the solubility product of sparingly soluble salts."
+  - quarterly
+summary: "Covers acid-base theories (Arrhenius, Lowry-Bronsted, Lewis), strength of acids and bases, ionisation of water, the pH scale, Ostwald's dilution law, the common ion effect, buffer solutions and Henderson-Hasselbalch equation, salt hydrolysis, and solubility product."
+references:
+  videos:
+    - custom:
+        title: "Acids and Bases"
+        desc: "INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b22205c0-61f5-11ee-97c5-3b4db2c3e61d.mp4"
+    - custom:
+        title: "ACIDS AND BASES"
+        desc: "acids and bases - Arrhenius Concept"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f27cea60-32ef-11ef-a847-b3b48ac303ab.mp4"
+    - custom:
+        title: "Strength of Acids and Bases"
+        desc: "Strength of Acids and Bases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1ee8fe40-e378-11ed-8121-537ef5161424.mp4"
+    - custom:
+        title: "Ionisation of Water, The pH Scale & Relation Between pH & pOH"
+        desc: "Ionization of water"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4744b780-5ddf-11ee-97a5-4f4c2441b396.mp4"
+    - custom:
+        title: "CC45_Ionisation of weak acids"
+        desc: "Ionisation of weak acids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9847aad6-8441-49b8-86e2-dc961a6a460b.mp4"
+    - custom:
+        title: "Common Ion Effect"
+        desc: "Common ion effect"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b57c5bd0-4377-11ef-af1c-cbb707a0def4.mp4"
+    - custom:
+        title: "Buffer Action"
+        desc: "Buffer solution - Buffer action"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5cca8700-ab1e-11ef-9b0e-039edb19e429.mp4"
+    - custom:
+        title: "Buffer capacity and buffer index , Henderson – Hasselbalch equation"
+        desc: "Buffer solution - Buffer capacity and buffer Index"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/689a9630-3782-442e-891c-c661d77d2a04.mp4"
+    - custom:
+        title: "Salt Hydrolysis - Part 1"
+        desc: "Salt Hydrolysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6e1bec0-1277-11ee-add1-bf1e8ceecd13.mp4"
+    - custom:
+        title: "Salt Hydrolysis - Part 2"
+        desc: "Salt Hydrolysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1558e370-3e65-11ee-8baf-4fd198ac07f9.mp4"
+    - custom:
+        title: "CC60_Neutralisation of acids and bases"
+        desc: "Salt Hydrolysis - Hydrolysis of salt of weak acid and weak base (Anionic and cationic Hydrolysis) - pH of the solution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f0b490a2-819c-4317-a8ac-404ee2571c6f.mp4"
+    - custom:
+        title: "CC51_Solubility Product"
+        desc: "Solubility Product"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e22d88a2-5d58-4994-9b3b-66733192e0c3.mp4"
+    - youtube: OP6RKqSp1Xw
+    - youtube: fI3U9T7LigY
+    - youtube: kBzPTEB21Po
+    - youtube: kO-9OajoPZs
+  links:
+    - "[Acid-Base Solutions Simulation - PhET](https://phet.colorado.edu/en/simulations/acid-base-solutions)"
+    - "[pH Scale Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/ph-scale)"
+    - "[Designing a Buffer Solution Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/127)"
+    - "[Solubility and the Common Ion Effect Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/122)"
+    - "[Neutralization Reaction Model - JavaLab](https://javalab.org/en/neutralization_reaction/)"
+    - "[Titration Virtual Lab Game - Interactive Chemistry](https://interactivechemistry.org/Titration2025/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 14: Acid-Base Equilibria"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 17: Additional Aspects of Aqueous Equilibria"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/17%3A_Additional_Aspects_of_Aqueous_Equilibria"
 ---
-
 # 8. IONIC EQUILIBRIUM
 
 ![](peter.png)

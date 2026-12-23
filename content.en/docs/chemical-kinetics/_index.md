@@ -1,12 +1,106 @@
 ---
-title: 'Chemical Kinetics'
+title: "Chemical Kinetics"
 categories:
-    - chemical-kinetics
+  - chemical-kinetics
 weight: 7
 tags:
-    - mid-term-1
-    - quarterly
-summary: "This unit explains the rate of chemical reactions and the factors affecting it, such as concentration, temperature, and catalysts. It describes the integrated rate equations for zero and first-order reactions, half-life periods, and pseudo-first-order reactions. The unit also highlights the collision theory of reaction rates and the effect of temperature on reaction rates via the Arrhenius equation."
+  - mid-term-1
+  - quarterly
+summary: "Covers rate of chemical reactions, stoichiometry and rate laws, order and molecularity, integrated rate equations for zero and first-order reactions, pseudo-first-order reactions, half-life period, collision theory, the Arrhenius equation, and factors affecting reaction rates."
+references:
+  videos:
+    - custom:
+        title: "Rate of a Chemical Reaction"
+        desc: "Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b4169020-f8b5-11ed-bb2c-83aa0d335f10.mp4"
+    - custom:
+        title: "Rate law and Rate constant"
+        desc: "Rate law and rate constant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4a4b24d0-e6ae-11ed-ad60-49601203791f.mp4"
+    - custom:
+        title: "Molecularity"
+        desc: "Molecularity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54a8b280-f982-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Chemical Kinetics Part 3"
+        desc: "Molecularity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f66d2aa0-6142-11ef-8294-a78ab813806a.mp4"
+    - custom:
+        title: "The Integrated Rate Equation"
+        desc: "The integrated rate equation - Integrated rate law for a first order reaction - Pseudo first order reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d64ae290-f982-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Chemical Kinetics Part 4"
+        desc: "The integrated rate equation - Integrated rate law for a first order reaction - Pseudo first order reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dea0c9b0-64f1-11ef-9e46-7b1e0c9b198f.mp4"
+    - custom:
+        title: "Half Life Period of a Reaction"
+        desc: "Half life period of a reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99387f30-f9ef-11ed-8978-edf8d7791433.mp4"
+    - custom:
+        title: "Collision Theory"
+        desc: "Collision theory"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf7e6700-2ee9-11ef-872b-0752e34ea44e.mp4"
+    - custom:
+        title: "Collision theory"
+        desc: "Collision theory"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a7b165d0-663b-11f0-9e6f-bf7e74216df3.mp4"
+    - custom:
+        title: "Arrhenius equation - The Effect of Temperature on Reaction Rate"
+        desc: "Arrhenius equation – The effect of temperature on reaction rate"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b614ce20-739a-11f0-a126-45ec1c308f3c.mp4"
+    - custom:
+        title: "Factors affecting the reaction rate"
+        desc: "Factors affecting the reaction rate - Nature and state of the reactant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6030310-3542-11ef-8bf9-bb83f2ee6a66.mp4"
+    - custom:
+        title: "Nature and state of the reactant"
+        desc: "Factors affecting the reaction rate - Nature and state of the reactant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/15ed4712-4ec9-4bcc-8dde-62d7e519a1d9.mp4"
+    - custom:
+        title: "Concentration of the reactant and Temperature of the reaction"
+        desc: "Factors affecting the reaction rate - Concentration of the reactants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0990139c-802c-4130-8e1e-58147dfb5aa2.mp4"
+    - custom:
+        title: "Effect of surface area of the reactant"
+        desc: "Factors affecting the reaction rate - Eff ect of surface area of the reactant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67d5c1c0-534b-11f0-a3b3-979c48e488cb.mp4"
+    - custom:
+        title: "Effect of presence of catalyst"
+        desc: "Factors affecting the reaction rate - Effect of presence of catalyst"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00711f50-4011-11ef-a3ce-5bf023dd0704.mp4"
+    - youtube: oh4L2gcI5ds
+    - youtube: 7I0Xg92_eA4
+    - youtube: 1iAxhc6EflI
+    - youtube: 16fFjAcxJSc
+  links:
+    - "[Reactions & Rates (Collision Theory) Simulation - PhET](https://phet.colorado.edu/en/simulations/reactions-and-rates)"
+    - "[Reaction Rates Simulation - AACT](https://teachchemistry.org/classroom-resources/reaction-rates-simulation)"
+    - "[Temperature and Reaction Rate Simulation - JavaLab](https://javalab.org/en/temperature_and_reaction_rate/)"
+    - "[Reaction Rate of Solution Simulation - JavaLab](https://javalab.org/en/reaction_rate_of_solution/)"
+    - "[Catalysis (Sucrose Hydrolysis) Interactive Game - Interactive Chemistry](https://interactivechemistry.org/Catalysis/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 12: Kinetics"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 14: Chemical Kinetics"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/14%3A_Chemical_Kinetics"
 ---
 ## Chemical Kinetics
 
