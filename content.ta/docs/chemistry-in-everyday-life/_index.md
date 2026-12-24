@@ -1,12 +1,49 @@
 ---
-title: 'அன்றாட வாழ்க்கையில் வேதியியல்'
+title: "அன்றாட வாழ்க்கையில் வேதியியல்"
 categories:
-    - chemistry-in-everyday-life
+  - chemistry-in-everyday-life
 weight: 15
-summary: "இந்த அலகு அன்றாட வாழ்வில் வேதியியலின் முக்கியத்துவம், மருந்துகள், உணவு சேர்க்கைகள் மற்றும் தூய்மையாக்கும் காரணிகளின் பங்களிப்பை விளக்குகிறது. இதில் பல்வேறு வகையான மருந்துகள், அவற்றின் இலக்குகள் மற்றும் உடலில் அவற்றின் செயல்பாட்டு வழிமுறைகள் விவரிக்கப்படுகின்றன. மேலும், பாதுகாப்பான உணவுப் பதப்படுத்திகள், செயற்கை இனிப்பூட்டிகள் மற்றும் சோப்புகள் மற்றும் சலவைப்பொடிகளின் வேதியியல் பண்புகள் பற்றியும் கூறப்படுகிறது."
+summary: "அன்றாட வாழ்வில் வேதியியலின் பயன்பாடுகள், மருந்துகள் மற்றும் அவற்றின் செயல்பாடுகள் (வலி நிவாரணிகள், நுண்ணுயிர் எதிரிகள்), உணவு சேர்க்கைகள் (பதப்படுத்திகள், செயற்கை இனிப்பூட்டிகள்), தூய்மையாக்கும் காரணிகள் (சோப்புகள், சலவைப்பொடிகள்) மற்றும் பலபடிகள் (சேர்க்கை மற்றும் குறுக்கப் பலபடியாக்கல், ரப்பர்கள், மக்கும் பலபடிகள்) ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "உணவுக் கூட்டுப் பொருட்கள்"
+        desc: "உணவுக் கூட்டுப் பொருட்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ba7b3410-abed-11ef-a060-370cc6297af3.mp4"
+    - custom:
+        title: "பலபடிகளின் வகைப்பாடு மற்றும் சேர்ப்பு பலபடியாக்கல்"
+        desc: "பல படிகள் - பலபடிகளின் வகைப்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c49b266-ce00-4e41-bd7f-cd2f57a81b3e.mp4"
+    - custom:
+        title: "பேக்கலைட் , மேலமைன் ஃபார்மால்டிஹைடு மற்றும் யூரியா ஃபார்மால்டிஹைடு பலபடி தயாரித்தல்"
+        desc: "பல படிகள் - சில முக்கியமான பல படிகளை தயாரித்தல் - பேக்கலைட் தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d615e2ff-a578-44f7-a2bc-c6cf8ad5388b.mp4"
+    - youtube: J3E0Gav45Kw
+    - youtube: ZJU34yTJL4M
+    - youtube: 2PHrJKbykVI
+    - youtube: rHxxLYzJ8Sw
+  links:
+    - "[Addition Polymerization Simulation - JavaLab](https://javalab.org/en/addition_polymerization/)"
+    - "[Surface Tension Lowering by Soaps/Detergents - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/surface-tension-lowering/)"
+    - "[Association Colloids (Micelle Cleansing Action) - Virtual Labs (IIITH)](https://csc-iiith.vlabs.ac.in/exp/association-colloids/)"
+    - "[Solvation Hero (Solubility & Drug Interactions) - Interactive Chemistry](https://interactivechemistry.org/SolvationHero6/)"
+    - "[3D Drug & Polymer Structure Explorer - MolView](https://molview.org/)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 31: Synthetic Polymers"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/31-why-this-chapter"
+    - b2:
+        title: "Chemistry for Changing Times — Chapter 18: Drugs (and Food & Polymers)"
+        authors:
+          - "John W. Hill"
+          - "Terry W. McCreary"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/18%3A_Drugs"
 ---
-
-
 # அன்றாட வாழ்க்கையில் வேதியியல் 15
 
 ## விளாடிமிர் பிரிலாக்

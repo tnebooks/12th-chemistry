@@ -1,12 +1,134 @@
 ---
-title: 'p-தொகுதி மூலக்கூறுகள் - II'
+title: "p-தொகுதி மூலக்கூறுகள் - II"
 categories:
-    - p-block-elements-ii
+  - p-block-elements-ii
 weight: 3
-summary: "இந்த அலகு p-பிளாக் மூலக்கூறுகளின் தொடர்ச்சியாகும். இதில் 15, 16 மற்றும் 17 குழுக்களில் உள்ள நைட்ரஜன், ஆக்சிஜன் மற்றும் ஹாலஜன் போன்ற மூலக்கூறுகளின் பண்புகள் மற்றும் சேர்மங்கள் விளக்கப்படுகின்றன. மேலும் இம்மூலக்கூறுகளின் தொழில்துறை பயன்பாடுகள் மற்றும் சுற்றுச்சூழல் முக்கியத்துவம் பற்றியும் கூறப்படுகிறது."
+tags:
+  - quarterly
+summary: "தொகுதி 15 (நைட்ரஜன், அம்மோனியா, நைட்ரிக் அமிலம், பாஸ்பரஸ், பாஸ்பீன், ஆக்சோ அமிலங்கள்), தொகுதி 16 (ஆக்சிஜன், கந்தகத்தின் புறவேற்றுமை வடிவங்கள், SO2, கந்தக அமிலம்), தொகுதி 17 (குளோரின், HCl, ஹேலஜன் இடைச்சேர்மங்கள்) மற்றும் தொகுதி 18 மந்த வாயு தனிமங்களின் பண்புகள் மற்றும் சேர்மங்களை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - வளம்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec75b854-fcb0-443d-af21-d141c31def48.mp4"
+    - custom:
+        title: "15ஆம் தொகுதித் தனிமங்களின் இயற் பண்புகள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - இயற் பண்புகள் - இயற் நிலைமை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/822a5970-fa67-4df2-9a55-3eb0bcdba561.mp4"
+    - custom:
+        title: "நைட்ரஜன்- தயாரித்தல், பண்புகள் மற்றும் பயன்கள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - நைட்ரஜன் - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ac18545-0ca0-4665-8657-6ffb042da57d.mp4"
+    - custom:
+        title: "அம்மோனியா - தயாரித்தல் பண்புகள் மற்றும் பயன்கள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - அமோனியா - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58ac395f-eb2c-4aa9-a484-c054fe7be38c.mp4"
+    - custom:
+        title: "நைட்ரிக் அமிலம்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - நைட்ரிக் அமிலம் - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17d4327f-9f6e-44ff-bded-c29347386a8a.mp4"
+    - custom:
+        title: "நைட்ரஜனின் ஆக்சைடுகள் மற்றும் ஆக்சோஅமிலங்கள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - நைட்ரஜனின் ஆக்சைடுகள் மற்றும் ஆக்சோ அமிலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a38dc49d-08dd-4531-ba29-f05665726bb6.mp4"
+    - custom:
+        title: "பாஸ்பரஸின் புறவேற்றுமை வடிவங்கள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - பாஸ்பரஸின் புற வேற்றுமை வடிவங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/62601b26-713e-4942-ac51-9dea1cb26e93.mp4"
+    - custom:
+        title: "பாஸ்பரஸின் பண்புகள் மற்றும் பயன்கள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - பாஸ்பரஸ் இன் பண்புகள் - ஆக்ஸிஜனுடன் வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2c429dc-c018-4652-bdca-1dea24b7495a.mp4"
+    - custom:
+        title: "பாஸ்பீன்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - பாஸ்பீன் (PH 3) - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c988ed56-6d7b-401a-9c59-3753675449f6.mp4"
+    - custom:
+        title: "பாஸ்பரஸ் ட்ரைகுளோரைடு மற்றும் பென்டாகுளோரைடு"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - பாஸ்பரஸ் டிரை குளோரைடு மற்றும் பெண்டா குளோரைடு - பாஸ்பரஸ் டிரை குளோரைடு தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/283f01ab-d78f-4243-b8e2-539d5355eece.mp4"
+    - custom:
+        title: "பாஸ்பரஸின் ஆக்ஸைடுகள் மற்றும் ஆக்ஸோஅமிலங்களின் அமைப்பு வாய்ப்பாடுகள்"
+        desc: "தொகுதி 15 (நைட்ரஜன் தொகுதி) தனிமங்கள் - பாஸ்பரசின் ஆக்சைடுகள் மற்றும் ஆக்சோ அமிலங்களின் அமைப்பு வாய்ப்பாடுகள் - பாஸ்பரசின் ஆக்சோ அமிலங்களின் அமைப்பு வாய்ப்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12ff5458-3b3a-4b28-b501-c42861eba720.mp4"
+    - custom:
+        title: "தொகுதி-16(ஆக்ஸிஜன் தொகுதி ) தனிமங்கள்"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - வளம் - பூமியின் வளிமண்டலத்தில் 20 சதவீதம் டைஆக்சிஜன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8877afd-f58a-493c-97b8-4bd240056bf6.mp4"
+    - custom:
+        title: "ஆக்ஸிஜன் தயாரித்தல்"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - ஆக்சிஜன் - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eb2f90f1-094f-4be5-bd39-5343a03bee9c.mp4"
+    - custom:
+        title: "கந்தகத்தின் புறவேற்றுமை வடிவங்கள்"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - கந்தகத்தின் புற வேற்றுமை வடிவங்கள் - Rhombic sulphur"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf4eeb6b-66b2-45be-b875-ea01f0fa26d9.mp4"
+    - custom:
+        title: "கந்தக டை ஆக்சைடு"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - கந்தக டை ஆக்சைடு - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/de7d8a1e-4fef-4886-a376-609a46c7d43a.mp4"
+    - custom:
+        title: "கந்தக அமிலத்தின் இயற்பண்புகள் மற்றும் தயாரித்தல் முறைகள்"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - கந்தக அமிலம் - தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f8f53a9-c65b-4865-a47c-0894c05b3a86.mp4"
+    - custom:
+        title: "கந்தக அமிலத்தின் வேதிப்பண்புகள் மற்றும் பயன்கள்"
+        desc: "தொகுதி 16 (ஆக்ஸிஜன் தொகுதி) தனிமங்கள் - கந்தக அமிலம் - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c1fa309-cad8-4c35-87a9-90062cec426a.mp4"
+    - custom:
+        title: "குளோரினைத் தயாரித்தல்"
+        desc: "தொகுதி 17 (ஹேலஜன் தொகுதி) தனிமங்கள் - பெருமளவில் குளோரினை தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d833fda3-fa64-4bd3-86dd-95418de46220.mp4"
+    - custom:
+        title: "ஹேலஜன் இடைச் சேர்மங்கள்"
+        desc: "தொகுதி 17 (ஹேலஜன் தொகுதி) தனிமங்கள் - ஹேலஜன் இடை சேர்மங்கள் - ஹேலஜன் இடை சேர்மங்களின் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cefd6a72-771c-47bd-a6e1-5bdef17b10be.mp4"
+    - custom:
+        title: "ஹேலஜனின் ஆக்சைடுகள்"
+        desc: "தொகுதி 17 (ஹேலஜன் தொகுதி) தனிமங்கள் - ஹேல ஜனின் ஆக்சைடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d510ef54-0347-4bad-8d7c-6b6c8883069d.mp4"
+    - custom:
+        title: "மந்த வாயுக்களின் இயற்பண்புகள்"
+        desc: "18வது தொகுதி தனிமங்கள் (மந்த வாயுக்கள்) - கிடைக்கப் பெறுதல் - இயற் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7a7396be-a534-4698-b45b-f21d508cb1af.mp4"
+    - custom:
+        title: "மந்த வாயுக்களின் வேதிப் பண்புகள்"
+        desc: "18வது தொகுதி தனிமங்கள் (மந்த வாயுக்கள்) - கிடைக்கப் பெறுதல் - வேதிப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8dd949d-1bb9-4eb4-8c09-c42964c652c3.mp4"
+    - youtube: NWhZ77Qm5y4
+    - youtube: xjLUJ-7m5v8
+    - youtube: UvxIBKiLeHo
+    - youtube: qNaBMvJXdJ4
+  links:
+    - "[Interactive Periodic Table & Element Properties - Ptable](https://ptable.com/)"
+    - "[Molecule Shapes (VSEPR) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[Molecule Polarity Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-polarity)"
+    - "[Le Chatelier's Principle (Ammonia Synthesis) - JavaLab](https://javalab.org/en/le_chateliers_principle_pressure/)"
+    - "[Element Symbol Typing Bubble Game - JavaLab](https://javalab.org/en/element_game_en/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 22: Chemistry of the Nonmetals"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/22%3A_Chemistry_of_the_Nonmetals"
 ---
-
-
 # p-தொகுதி தனிமங்கள் 3
 
 ![](image.png)

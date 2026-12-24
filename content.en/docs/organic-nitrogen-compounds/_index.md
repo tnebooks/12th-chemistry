@@ -1,11 +1,91 @@
 ---
-title: 'Organic Nitrogen Compounds'
+title: "Organic Nitrogen Compounds"
 categories:
-    - organic-nitrogen-compounds
+  - organic-nitrogen-compounds
 weight: 13
-summary: "This unit explains the nomenclature, preparation methods, and properties of nitro compounds, amines, and diazonium salts. It describes the basic strength of amines, electrophilic substitution reactions, and chemical tests to distinguish primary, secondary, and tertiary amines. The unit also highlights alkyl cyanides, isocyanides, and the vital role of diazonium salts in synthetic organic chemistry."
+tags:
+  - mid-term-2
+summary: "Covers classification, nomenclature, isomerism, preparation, and reactions of nitro compounds (nitroalkanes and nitrobenzene), amines (basicity, Gabriel phthalimide, Hofmann, and Hinsberg tests), benzene diazonium salts (Sandmeyer and coupling reactions), and alkyl cyanides and isocyanides."
+references:
+  videos:
+    - custom:
+        title: "NITRO COMPOUNDS"
+        desc: "NITRO COMPOUNDS"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df52502d-9243-45c7-8189-b6218c50c278.mp4"
+    - custom:
+        title: "Nomenclature of nitroalkanes"
+        desc: "NITRO COMPOUNDS - Nomenclature of nitroalkanes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13d35983-85e5-4b8e-834d-bb8586517957.mp4"
+    - custom:
+        title: "Isomerism in Nitroalkanes"
+        desc: "NITRO COMPOUNDS - ISOMERISM"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf6bcaa0-09e4-491b-9b6c-5eeacefa78f8.mp4"
+    - custom:
+        title: "Acidic nature of nitro alkanes"
+        desc: "NITRO COMPOUNDS - Acidic nature of nitro alkanes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/973cb65a-5433-4ede-a537-d37201073bf3.mp4"
+    - custom:
+        title: "Preparation of Nitroarenes"
+        desc: "NITRO COMPOUNDS - Preparation of Nitroarenes - By Direct nitration"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b8aa29eb-1810-4247-ba76-e5c24fb3b9ad.mp4"
+    - custom:
+        title: "Electrophilic Substitution Reactions in Nitrobenzene"
+        desc: "NITRO COMPOUNDS - Chemical properties of nitroalkanes - Electrophilic substitution reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/39aef380-6903-11ef-af36-69eaa15c072b.mp4"
+    - custom:
+        title: "Structure of Amines and General Methods of Preparation of Amines"
+        desc: "Amines - clasification - Structure of amines"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1fc4cce0-bb90-11ee-9bb8-d94dc859af4f.mp4"
+    - custom:
+        title: "Basic strength of aniline"
+        desc: "Amines - clasification - Chemical properties - Basic strength of aniline"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a957860-69ec-11ef-a747-ed7ba7b2b816.mp4"
+    - custom:
+        title: "Electrophilic Substitution Reactions in Aniline"
+        desc: "Amines - clasification - Chemical properties of amines - Electrophilic substitution reactions in Aniline"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/843c4650-66d3-11ef-b235-e91ff3fe5b0b.mp4"
+    - custom:
+        title: "Diazonium Salts"
+        desc: "DIAZONIUM SALTS - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8a5ba50-5dce-11ee-97a5-4f4c2441b396.mp4"
+    - custom:
+        title: "Cyanides - introduction, methods of preparation and nomenclature"
+        desc: "CYANIDES AND ISOCYANIDES - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/46b06430-67a3-11ef-a9a4-3beea32bddd9.mp4"
+    - custom:
+        title: "Properties Of Cyanides"
+        desc: "CYANIDES AND ISOCYANIDES - Properties Of Cyanide - Physical Properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b826120-8570-11ef-9c19-b5ef90a4640d.mp4"
+    - custom:
+        title: "CC55_Alkyl Isocyanides"
+        desc: "CYANIDES AND ISOCYANIDES - Uses of organic nitrogen compounds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f1587c9-8a85-41be-8092-205d55113015.mp4"
+    - youtube: UzT_pqsaa3s
+    - youtube: QHdtj8gUXpw
+    - youtube: CApM8s3-C-M
+    - youtube: kFNMB3rY9Ls
+  links:
+    - "[Ketone Crush & Functional Group Recognition - Interactive Chemistry](https://interactivechemistry.org/IntroPageKetoneCrush/)"
+    - "[3D Amine, Nitro & Diazonium Visualizer - MolView](https://molview.org/)"
+    - "[Build a Molecule (Organic Nitrogen Isomers) - PhET](https://phet.colorado.edu/en/simulations/build-a-molecule)"
+    - "[Acid-Base Solutions (Amine Basicity & pH) - PhET](https://phet.colorado.edu/en/simulations/acid-base-solutions)"
+    - "[PubChem 3D Compound & Functional Group Explorer - NCBI](https://pubchem.ncbi.nlm.nih.gov/)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 24: Amines and Heterocycles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/24-why-this-chapter"
+    - b2:
+        title: "Organic Chemistry — Chapter 20: Carboxylic Acids and Nitriles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/20-why-this-chapter"
 ---
-
 # 13. ORGANIC NITROGEN COMPOUNDS
 
 ![**Donald James Cram**](img13.png)

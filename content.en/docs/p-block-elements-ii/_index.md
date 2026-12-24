@@ -1,11 +1,134 @@
 ---
-title: 'p-Block Elements-II'
+title: "p-Block Elements-II"
 categories:
-    - p-block-elements-ii
+  - p-block-elements-ii
 weight: 3
-summary: "This unit continues the study of p-block elements, focusing on important groups such as 15, 16, and 17. It explains the properties, structures, and chemical behavior of elements like nitrogen, oxygen, and halogens along with their compounds. The unit also highlights industrial applications and environmental significance of these elements."
+tags:
+  - quarterly
+summary: "Covers the chemistry of Group 15 (nitrogen, ammonia, nitric acid, phosphorus, phosphine, oxides and oxoacids), Group 16 (oxygen, sulphur allotropes, SO2, sulphuric acid), Group 17 (chlorine, HCl, interhalogens, halogen oxoacids), and Group 18 noble gas elements."
+references:
+  videos:
+    - custom:
+        title: "Group 15 (Nitrogen family) elements - Occurrence"
+        desc: "Group 15 (Nitrogen group) element - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec75b854-fcb0-443d-af21-d141c31def48.mp4"
+    - custom:
+        title: "Physical Properties of the Group 15 Elements"
+        desc: "Group 15 (Nitrogen group) element - Physical properties - physicacal state"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/822a5970-fa67-4df2-9a55-3eb0bcdba561.mp4"
+    - custom:
+        title: "Nitrogen - preparation, properties and uses"
+        desc: "Group 15 (Nitrogen group) element - Nitrogen - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ac18545-0ca0-4665-8657-6ffb042da57d.mp4"
+    - custom:
+        title: "Ammonia - preparation, properties and uses"
+        desc: "Group 15 (Nitrogen group) element - Ammonia - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58ac395f-eb2c-4aa9-a484-c054fe7be38c.mp4"
+    - custom:
+        title: "Nitric acid"
+        desc: "Group 15 (Nitrogen group) element - Nitric acid - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17d4327f-9f6e-44ff-bded-c29347386a8a.mp4"
+    - custom:
+        title: "Oxides and Oxoacids of Nitrogen"
+        desc: "Group 15 (Nitrogen group) element - Oxides and oxoacids of nitrogen"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a38dc49d-08dd-4531-ba29-f05665726bb6.mp4"
+    - custom:
+        title: "Allotropic forms of Phosphorus"
+        desc: "Group 15 (Nitrogen group) element - Allotropic forms of phosphorus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/62601b26-713e-4942-ac51-9dea1cb26e93.mp4"
+    - custom:
+        title: "Properties and Uses of Phosphorus"
+        desc: "Group 15 (Nitrogen group) element - Properties of phosphorus - Reaction with oxygen"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2c429dc-c018-4652-bdca-1dea24b7495a.mp4"
+    - custom:
+        title: "Phosphine"
+        desc: "Group 15 (Nitrogen group) element - Phosphine - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c988ed56-6d7b-401a-9c59-3753675449f6.mp4"
+    - custom:
+        title: "Phosphorous Trichloride and Pentachloride"
+        desc: "Group 15 (Nitrogen group) element - Phosphorous tri and penta chloride - Preparation of Phosphorous tri chloride"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/283f01ab-d78f-4243-b8e2-539d5355eece.mp4"
+    - custom:
+        title: "Structure of oxides and oxoacids of phosphorus"
+        desc: "Group 15 (Nitrogen group) element - Structure of Oxides and Oxoacids of Phosphorous"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12ff5458-3b3a-4b28-b501-c42861eba720.mp4"
+    - custom:
+        title: "Occurrence of Group-16 [OXYGEN] Family"
+        desc: "Group 16 (Oxygen group) elements: - Occurrence - 20 % of earth atmosphere contains dioxygen"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8877afd-f58a-493c-97b8-4bd240056bf6.mp4"
+    - custom:
+        title: "Preparation of Oxygen"
+        desc: "Group 16 (Oxygen group) elements: - Oxygen - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eb2f90f1-094f-4be5-bd39-5343a03bee9c.mp4"
+    - custom:
+        title: "Allotropic Forms of Sulphur"
+        desc: "Group 16 (Oxygen group) elements: - Allotropic forms of Sulphur - Rhombic sulphur"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf4eeb6b-66b2-45be-b875-ea01f0fa26d9.mp4"
+    - custom:
+        title: "Sulphur Dioxide"
+        desc: "Group 16 (Oxygen group) elements: - Sulphur dioxide - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/de7d8a1e-4fef-4886-a376-609a46c7d43a.mp4"
+    - custom:
+        title: "Preparation and properties of sulphuric acid"
+        desc: "Group 16 (Oxygen group) elements: - Sulphuric acid - Preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f8f53a9-c65b-4865-a47c-0894c05b3a86.mp4"
+    - custom:
+        title: "Chemical properties and Uses of sulphuric acid"
+        desc: "Group 16 (Oxygen group) elements: - Sulphuric acid - Chemical Properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c1fa309-cad8-4c35-87a9-90062cec426a.mp4"
+    - custom:
+        title: "Manufacture of chlorine"
+        desc: "Group 17 (Halogen group) elements - Manufacture of chlorine"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d833fda3-fa64-4bd3-86dd-95418de46220.mp4"
+    - custom:
+        title: "Interhalogen compounds"
+        desc: "Group 17 (Halogen group) elements - Inter halogen compounds - Proerties of Interhalogen Compounds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cefd6a72-771c-47bd-a6e1-5bdef17b10be.mp4"
+    - custom:
+        title: "Oxides of Halogen"
+        desc: "Group 17 (Halogen group) elements - Oxides of halogen"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d510ef54-0347-4bad-8d7c-6b6c8883069d.mp4"
+    - custom:
+        title: "Physical properties of Noble gas elements"
+        desc: "Group 18 (Inert gases) elements - Occurrence - Physical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7a7396be-a534-4698-b45b-f21d508cb1af.mp4"
+    - custom:
+        title: "Chemical Properties of Noble Gases"
+        desc: "Group 18 (Inert gases) elements - Occurrence - Chemical Properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8dd949d-1bb9-4eb4-8c09-c42964c652c3.mp4"
+    - youtube: NWhZ77Qm5y4
+    - youtube: xjLUJ-7m5v8
+    - youtube: UvxIBKiLeHo
+    - youtube: qNaBMvJXdJ4
+  links:
+    - "[Interactive Periodic Table & Element Properties - Ptable](https://ptable.com/)"
+    - "[Molecule Shapes (VSEPR) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[Molecule Polarity Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-polarity)"
+    - "[Le Chatelier's Principle (Ammonia Synthesis) - JavaLab](https://javalab.org/en/le_chateliers_principle_pressure/)"
+    - "[Element Symbol Typing Bubble Game - JavaLab](https://javalab.org/en/element_game_en/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 22: Chemistry of the Nonmetals"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/22%3A_Chemistry_of_the_Nonmetals"
 ---
-
 # 3. p-BLOCK ELEMENTS-II
 
 ![**Sir William Ramsay,**  **(1852 – 1916)**  ](Ram.png)

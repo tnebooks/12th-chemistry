@@ -1,11 +1,103 @@
 ---
-title: 'Solid State'
+title: "Solid State"
 categories:
-    - solid-state
+  - solid-state
 weight: 6
-summary: "This unit explains the classification of solids, distinguishing between crystalline and amorphous solid states. It describes crystal lattices, unit cells, packing efficiency, and the application of Bragg's equation in analyzing crystal structures. The unit also highlights various stoichiometric and non-stoichiometric defects, along with the electrical and magnetic properties of solids."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "Covers crystalline and amorphous solids, classification of crystalline solids (ionic, covalent, molecular, metallic), crystal lattices and unit cells (SC, BCC, FCC), Bragg's equation, density calculations, close packing and radius ratio, and crystal imperfections (Schottky, Frenkel, and non-stoichiometric defects)."
+references:
+  videos:
+    - custom:
+        title: "General characteristics of solids"
+        desc: "Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c566d5d0-fc69-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "Classification of Crystalline Solids"
+        desc: "Classification of crystalline solids - Ionic solids - Characteristics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dce448e0-d6e4-11ee-bb04-b1ac583a2274.mp4"
+    - custom:
+        title: "Crystal lattice and unit cell, Primitive and non-primitive unit cell"
+        desc: "Crystal lattice and unit cell"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc86ed50-f981-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "CC4_Primitive (or) simple cubic unit cell.(SC)"
+        desc: "Primitive and non-primitive unit cell - Primitive (or) simple cubic unit cell.(SC)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0b09a40-a155-11ee-83dc-a9b30a6c4e64.mp4"
+    - custom:
+        title: "CC3_Calculations involving unit cell dimensions"
+        desc: "Primitive and non-primitive unit cell - Calculations involving unit cell dimensions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7e6b0f0-aafa-11ee-92fb-0f700d68a7dd.mp4"
+    - custom:
+        title: "Calculation of density"
+        desc: "Primitive and non-primitive unit cell - Calculation of density"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0646d3f0-50c1-11ef-b427-5758cab534d9.mp4"
+    - custom:
+        title: "Calculating the Density of Cubic Unit Cells"
+        desc: "Primitive and non-primitive unit cell - Calculation of density"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ce756f0-518a-11ef-bbd3-c9531eb40dfd.mp4"
+    - custom:
+        title: "Packing in Crystals - Part 1"
+        desc: "Packing in crystals - Linear arrangement of spheres in one direction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/be34ddb0-11e6-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "Packing in Crystals - Part 2"
+        desc: "Packing in crystals - Linear arrangement of spheres in one direction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/01279720-2bb9-11ee-b10d-5b0f0414ba3d.mp4"
+    - custom:
+        title: "Cubic Close Packing"
+        desc: "Packing in crystals - Two dimensional close packing - AAA… type"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d67eee00-639e-11ef-851d-63d9c4ff5451.mp4"
+    - custom:
+        title: "CC2_Packing efficiency Of SC"
+        desc: "Packing in crystals - Simple cubic arrangement - Packing efficiency Of SC"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/02bb58c0-aeda-11ee-85d8-f3dac5eda40d.mp4"
+    - custom:
+        title: "Hexagonal and Cubic Close Packing Arrangement"
+        desc: "Packing in crystals - The hexagonal and face centered cubic arrangement - Formation of first layer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dddfeb20-9069-11ef-92a2-7bb0b35ad229.mp4"
+    - custom:
+        title: "Void"
+        desc: "Packing in crystals - The hexagonal and face centered cubic arrangement - Radius ratio"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3843a010-8e18-11ef-9a1a-d1c4fc5aa332.mp4"
+    - custom:
+        title: "IMPERFECTION IN CRYSTALS"
+        desc: "Imperfection in solids - Schottky defect"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f93f320-7cae-11ef-8628-3bb67147a7ee.mp4"
+    - youtube: SQMrki3uX2s
+    - youtube: HCWwRh5CXYU
+    - youtube: Cjce4QumZNk
+    - youtube: ajj3henEIEA
+  links:
+    - "[States of Matter & Crystal Phase Simulation - PhET](https://phet.colorado.edu/en/simulations/states-of-matter)"
+    - "[NaCl Ionic Crystal Lattice Simulation - JavaLab](https://javalab.org/en/nacl_ionic_bond/)"
+    - "[Structure of Ice 3D Crystal Lattice - JavaLab](https://javalab.org/en/structure_of_ice_3d/)"
+    - "[Ductility & Metallic Crystal Lattice Simulation - JavaLab](https://javalab.org/en/ductile_and_malleable_properties_of_pure_metal/)"
+    - "[Matchmaker Ionic Bonding Game - Interactive Chemistry](https://interactivechemistry.org/Matchmaker/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 10: Liquids and Solids (Solid State & Crystal Lattices)"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 12: Solids and Modern Materials"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/12%3A_Solids_and_Modern_Materials"
 ---
-
 # 6. SOLID STATE
 
 ![](sir.png)

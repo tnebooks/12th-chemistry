@@ -1,11 +1,223 @@
 ---
-title: 'Carbonyl Compounds and Carboxylic Acids'
+title: "Carbonyl Compounds and Carboxylic Acids"
 categories:
-    - carbonyl-compounds-and-carboxylic-acids
+  - carbonyl-compounds-and-carboxylic-acids
 weight: 12
-summary: "This unit explains the nomenclature, methods of preparation, and chemical mechanisms of aldehydes, ketones, and carboxylic acids. It describes nucleophilic addition reactions of the carbonyl group alongside important named reactions like honest Aldol and Cannizzaro condensations. The unit also highlights the acidity of carboxylic acids, the synthesis of their functional derivatives, and their industrial applications."
+tags:
+  - quarterly
+summary: "Covers nomenclature, preparation, nucleophilic addition, oxidation and reduction reactions (Clemmensen, Wolff-Kishner), named reactions (Aldol, Cannizzaro, Benzoin, Perkin, Knoevenagel), aldehyde tests, acidity and reactions of carboxylic acids (HVZ, Kolbe's), and functional derivatives (acid halides, anhydrides, esters, amides)."
+references:
+  videos:
+    - custom:
+        title: "Nomenclature of Aldehydes and Ketones"
+        desc: "Nomenclature of Aldehydes and Ketones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf0dd2ac-51d6-45ee-a23d-aa21b147c4ea.mp4"
+    - custom:
+        title: "General methods of Preparation of Aldehyde and Ketone"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of aldehydes and ketones - Oxidation and catalytic dehydroge nation of alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/468cd1a0-7680-11ef-84e7-f744781a2ac5.mp4"
+    - custom:
+        title: "Rossenmund Reduction Reaction"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of aldehydes - Rosenmund reduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d488a9c0-7cac-11ef-b470-2fd972d31548.mp4"
+    - custom:
+        title: "STEPHEN REACTION"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of aldehydes - Stephen's reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35761e10-7ef7-11ef-8d71-67ab06884fb8.mp4"
+    - custom:
+        title: "Selective Reduction of cyanides"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of aldehydes - Selective reduction of cyanides"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5b7fdd20-9a8c-11ef-9ac2-3fa49cbe976d.mp4"
+    - custom:
+        title: "Side chain oxidation of toluene and its derivatives"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of benzaldehyde - Toluene and its derivatives"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1fda83f0-a591-11ef-a75a-3362ca98577d.mp4"
+    - custom:
+        title: "Gattermann - Koch Reaction"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of benzaldehyde - Gattermann - Koch reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8e0e5eb0-acb1-11ef-a3c0-79da1fb80c38.mp4"
+    - custom:
+        title: "PREPARATION OF KETONES USING DIALKYL CADMIUM"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of ketones - ketones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f7195a0-c697-11ef-b154-7998e2a66867.mp4"
+    - custom:
+        title: "PREPARATIONS OF PHENYLKETONES"
+        desc: "General methods of preparation of aldehydes and ketones - Preparation of ketones - Preparation of phenyl ketones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0176df20-cf22-11ef-b301-a98469a6b212.mp4"
+    - custom:
+        title: "Nucleophilic Addition Reactions"
+        desc: "Chemical properties of aldehydes and ketones - Nucleophilic addition reactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13f7c030-24bc-11ef-9b82-4517fbd3733c.mp4"
+    - custom:
+        title: "Examples of Nucleophilic Addition Reactions"
+        desc: "Chemical properties of aldehydes and ketones - Nucleophilic addition reactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c709ce0-32dd-11ef-a847-b3b48ac303ab.mp4"
+    - custom:
+        title: "Oxidation Of Aldehydes And Ketones"
+        desc: "Chemical properties of aldehydes and ketones - oxidation of aldehyde and ketones - oxidation of aldehydes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9033bb00-bb93-11ee-9153-fd1430b970dc.mp4"
+    - custom:
+        title: "Reduction to Alcohols"
+        desc: "Chemical properties of aldehydes and ketones - Reduction reactions - Reduction to alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c4d600f6-ba8c-423d-ac43-8f02f2faa313.mp4"
+    - custom:
+        title: "Clemmensen Reduction And Wolf Kishner Reduction"
+        desc: "Chemical properties of aldehydes and ketones - Reduction reactions - Reduction to hydrocarbon"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a631a460-bb90-11ee-9bb8-d94dc859af4f.mp4"
+    - custom:
+        title: "Clemmensen Reduction reaction"
+        desc: "Chemical properties of aldehydes and ketones - Reduction reactions - Reduction to hydrocarbon"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b8f0f00-6ebd-11f0-8c49-7f597a6fb9ec.mp4"
+    - custom:
+        title: "WOLFF KISHNER REDUCTION REACTION"
+        desc: "Chemical properties of aldehydes and ketones - Reduction reactions - Reduction to hydrocarbon"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/099444f0-72be-11f0-9a77-1ffbce441dec.mp4"
+    - custom:
+        title: "Reduction to pinacols"
+        desc: "Chemical properties of aldehydes and ketones - Reduction reactions - Reduction to pinacols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ee1a51e-e54c-406b-9f54-31eadfc0e9c9.mp4"
+    - custom:
+        title: "Haloform Reaction"
+        desc: "Chemical properties of aldehydes and ketones - Halo from reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f49d992f-698b-495f-8474-cd72daddd2e7.mp4"
+    - custom:
+        title: "Condensation Reactions Of Aldehydes And Ketones"
+        desc: "Chemical properties of aldehydes and ketones - Reaction involving alkyl group - Aldol condensation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/29fccd20-68ca-11ee-b8b6-95772df41720.mp4"
+    - custom:
+        title: "ALDOL CONDENSATION"
+        desc: "Chemical properties of aldehydes and ketones - Reaction involving alkyl group - Aldol condensation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf63f0c0-3eb9-11ef-8dfc-57c32f49c005.mp4"
+    - custom:
+        title: "Cannizzaro Reaction"
+        desc: "Chemical properties of aldehydes and ketones - Some important reactions of benzaldehyde - Cannizaro reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3fbd74f0-32f2-11ef-8a9a-87396cb9c817.mp4"
+    - custom:
+        title: "BENZOIN CONDENSATION"
+        desc: "Chemical properties of aldehydes and ketones - Some important reactions of benzaldehyde - benzoin condensation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f1dbe860-ae12-11ef-bb39-99f7e6adae6d.mp4"
+    - custom:
+        title: "Perkin's Reaction"
+        desc: "Chemical properties of aldehydes and ketones - Some important reactions of benzaldehyde - Perkins' reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/81ae75f0-a591-11ef-a75a-3362ca98577d.mp4"
+    - custom:
+        title: "Knoevenagel reaction"
+        desc: "Chemical properties of aldehydes and ketones - Some important reactions of benzaldehyde - Knoevenagal reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a5f43bb0-c117-11ef-b4f1-a1d4a1bdc3b8.mp4"
+    - custom:
+        title: "Electrophilic substitution reactions of benzaldehyde"
+        desc: "Chemical properties of aldehydes and ketones - Some important reactions of benzaldehyde - electrophilic substitution reactions of benzaldehyde"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f9698a10-d888-11ef-9743-fdce316b01ac.mp4"
+    - custom:
+        title: "Test For Aldehyde And Uses Of Aldehydes And Ketones"
+        desc: "Test for aldehydes - Tollens reagent test"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cace89d0-eaa9-11ee-b660-d540fe0964c2.mp4"
+    - custom:
+        title: "Structure of Carboxylic group"
+        desc: "Structure of carboxyl group"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c5ebbd0-e7aa-11ef-a4c5-d1008e933cb6.mp4"
+    - custom:
+        title: "Hydrolysis of Ester"
+        desc: "Methods of Preparation of carboxylic acids - Acidic hydrolysis of esters"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ac18dd80-1e90-11f0-ae12-e9e7104492f4.mp4"
+    - custom:
+        title: "Methods of Preparation of carboxylic acids from Grignard Reagent"
+        desc: "Methods of Preparation of carboxylic acids - From Grignard reagent"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7fb9f600-2b35-11f0-9472-4d6369d99218.mp4"
+    - custom:
+        title: "Methods of Preparation of carboxylic acids from Hydrolysis of acyl halides and anhydrides"
+        desc: "Methods of Preparation of carboxylic acids - Hydrolysis of acylhalides and anhydrides - Hydrolysis of acid chlorides"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8096cab0-896a-11f0-8ec0-75af82cafc0f.mp4"
+    - custom:
+        title: "Methods of Preparation of carboxylic acids from oxidation of alkyl benzene"
+        desc: "Methods of Preparation of carboxylic acids - Oxidation of alkyl benzenes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7220ce10-114a-11f0-9d1e-23dbc69009eb.mp4"
+    - custom:
+        title: "Chemical properties of carboxylic acids"
+        desc: "Chemical properties of carboxylic acids - Reactions involving cleavage of O -H bond - Reactions with metals"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99fab4c6-afe1-4286-a35b-b7d0b00857f5.mp4"
+    - custom:
+        title: "ESTERIFICATION REACTION"
+        desc: "Chemical properties of carboxylic acids - Reactions involving cleavage of C - OH bond - Reaction with alcohols (Esterification)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3c4625c0-a051-11ef-ac0a-9fc23c98056f.mp4"
+    - custom:
+        title: "Reactions Involving – COOH group"
+        desc: "Chemical properties of carboxylic acids - reactions involving -COOH group - Reduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63337696-4cb5-45af-8cef-f4b37b31e09d.mp4"
+    - custom:
+        title: "Kolbe's electrolytic decarboxylation"
+        desc: "Chemical properties of carboxylic acids - reactions involving -COOH group - Kolbe's electrolytic decarboxylation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2e1795b8-1cbd-4617-b964-1dedccacf139.mp4"
+    - custom:
+        title: "HVZ Reaction"
+        desc: "Chemical properties of carboxylic acids - Substitution reactions in the hydrocarbon part - Alpha halogenation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cecf8190-34a1-11f0-821c-578866044d7b.mp4"
+    - custom:
+        title: "Electrophilic substitution in aromatic carboxylic acids"
+        desc: "Chemical properties of carboxylic acids - Substitution reactions in the hydrocarbon part - Electrophilic substitution in aromatic carboxylic acids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/23e79c09-c07b-4dd2-95dc-ff538124f125.mp4"
+    - custom:
+        title: "Acidity of Carboxylic Acids"
+        desc: "Acidity of carboxylic acids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c5aa17e0-5fa7-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "Functional Derivatives of Carboxylic Acids"
+        desc: "Functional derivatives of carboxylic acids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53499e4c-2f67-448d-a6a8-3ac217a13bed.mp4"
+    - custom:
+        title: "Methods of preparation of acid chloride"
+        desc: "Functional derivatives of carboxylic acids - Acid Halides - Methods of preparation of acid chloride"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/119604b5-a8f3-4b94-b606-0b8293d12fa1.mp4"
+    - custom:
+        title: "METHODS OF PREPARATION OF ACID ANHYDRIDE"
+        desc: "Functional derivatives of carboxylic acids - Acid anhydride - Methods of preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb9ed25b-cf41-4367-b833-bb2d1cf3baef.mp4"
+    - custom:
+        title: "CHEMICAL PROPERTIES OF ACID ANHYDRIDE"
+        desc: "Functional derivatives of carboxylic acids - Acid anhydride - Chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6ca0cf6-af6e-4784-956f-84368f29fb2d.mp4"
+    - custom:
+        title: "METHODS OF PREPARATION OF ESTERS"
+        desc: "Functional derivatives of carboxylic acids - Esters - Methods of preparation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d7accc2-03d1-4b69-a092-57af11760e1f.mp4"
+    - custom:
+        title: "METHODS OF PREPARATION OF ACID AMIDES"
+        desc: "Functional derivatives of carboxylic acids - Esters - Chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9ea3de4f-4245-49b1-872d-b0c066d1a27a.mp4"
+    - custom:
+        title: "Chemical Properties of Acid Amides"
+        desc: "Functional derivatives of carboxylic acids - Acid Amides - Chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0a692ea9-3d29-4956-82e7-968ff55c0aaa.mp4"
+    - custom:
+        title: "HOFMANN BROMAMIDE DEGRADATION"
+        desc: "Functional derivatives of carboxylic acids - Acid Amides - Chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3dab1a56-ec32-4688-b3ba-e6eb2d94f763.mp4"
+    - youtube: yHkl_sAEf1g
+    - youtube: OBT3otCRBxg
+    - youtube: yJsOrKly3XQ
+    - youtube: MWii7tL0T84
+  links:
+    - "[Ketone Crush (Functional Group Game) - Interactive Chemistry](https://interactivechemistry.org/IntroPageKetoneCrush/)"
+    - "[Fischer Esterification Reaction Game - Interactive Chemistry](https://interactivechemistry.org/Esterification/)"
+    - "[Ester Molecule Interactive Simulation - JavaLab](https://javalab.org/en/ester/)"
+    - "[3D Carbonyl & Carboxylic Acid Visualizer - MolView](https://molview.org/)"
+    - "[Molecule Polarity (Carbonyl Dipole) Simulation - PhET](https://phet.colorado.edu/en/simulations/molecule-polarity)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 19: Aldehydes and Ketones: Nucleophilic Addition Reactions"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/19-why-this-chapter"
+    - b2:
+        title: "Organic Chemistry — Chapter 20: Carboxylic Acids and Nitriles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/20-why-this-chapter"
 ---
-
 # 12. CARBONYL COMPOUNDS AND CARBOXYLIC ACIDS
 
 ![](von.png)

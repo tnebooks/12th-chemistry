@@ -1,11 +1,98 @@
 ---
-title: 'Metallurgy'
+title: "Metallurgy"
 categories:
-    - metallurgy
+  - metallurgy
 weight: 1
-summary: "This unit explains the principles of metallurgy, focusing on the extraction of metals from their ores and the processes involved in purification. It covers key steps such as concentration, roasting, calcination, reduction, and refining techniques used to obtain pure metals. The unit also highlights the importance of alloys and their applications in daily life and industry."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "Covers the principles of metallurgy, including occurrence of metals, ore concentration (gravity separation, froth flotation, leaching, magnetic separation), extraction of crude metals, thermodynamic (Ellingham diagram) and electrochemical (Hall-Heroult) principles, refining methods, and applications of Al, Zn, Fe, Cu, and Au."
+references:
+  videos:
+    - custom:
+        title: "Metallurgy Part 1"
+        desc: "Metallurgy - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76b8e040-1d88-11ef-982e-f92705a8e9a3.mp4"
+    - custom:
+        title: "Gravity Separation or Hydraulic Wash"
+        desc: "Concentration of ores - Gravity separation or Hydraulic wash"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a9d0630-4b2b-11ef-b675-ff80a4c49c99.mp4"
+    - custom:
+        title: "Froth Flotation Method"
+        desc: "Concentration of ores - Froth flotation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00914d10-a741-11ef-a163-09d69f6177f0.mp4"
+    - custom:
+        title: "leaching"
+        desc: "Concentration of ores - Leaching - Cyanide leaching"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cf4a9b0-2893-11ef-8046-dbc4dcf32470.mp4"
+    - custom:
+        title: "Magnetic separation"
+        desc: "Concentration of ores - Magnetic separation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ec51f80-2716-11ef-8dd6-bf8ed3d7568e.mp4"
+    - custom:
+        title: "Roasting and calcination"
+        desc: "Extraction of crude metal - Conversion of ores into oxides - Roasting"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5944e277-0193-4f82-aa70-aa75cb8c31cb.mp4"
+    - custom:
+        title: "Ellingham diagram and It's Applications"
+        desc: "Thermodynamic principle of metallurgy - Ellingham diagram - Observations from the Ellingham diagram."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e0aea590-fc62-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "CC59_Observations from the Ellingham diagram"
+        desc: "Thermodynamic principle of metallurgy - Ellingham diagram - Observations from the Ellingham diagram."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b7da4be-2c40-4c27-a84c-b026b8c58ff9.mp4"
+    - custom:
+        title: "CC57_Applications and Limitations of Ellingham diagram"
+        desc: "Thermodynamic principle of metallurgy - Applications of the Ellingham diagram - Limitations of Ellingham diagram"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed9ee0ab-27e5-4790-8bc2-ae0f3615c146.mp4"
+    - custom:
+        title: "Hall - Heroult Process of Extraction of Aluminium"
+        desc: "Electrochemical principle of metallurgy - Electrochemial extraction of aluminium - Hall-Heroult process"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c2f5910-2e46-11ef-89a8-49668561a40a.mp4"
+    - custom:
+        title: "CC43_Refining process, Part 1"
+        desc: "Refining process - Distillation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e080da9a-f13b-45ef-99c7-d6701982cad6.mp4"
+    - custom:
+        title: "Electrolytic Refining"
+        desc: "Refining process - Electrolytic refining"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b647f3f0-9b81-11ef-acfe-639aabd7d09d.mp4"
+    - custom:
+        title: "CC44_Refining process, Part 2"
+        desc: "Refining process - Electrolytic refining"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/89a2fe06-7610-451c-9461-af947d2af441.mp4"
+    - custom:
+        title: "Zone Refining"
+        desc: "Refining process - Zone Refining"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b971830-1fea-11ef-b7e8-fb0436446731.mp4"
+    - youtube: 1QEoJgbmY-4
+    - youtube: 7xUKdxk6BCg
+    - youtube: 6P90li2PHfA
+    - youtube: pgX4Xlw0NbM
+  links:
+    - "[Activity Series of Metals Simulation - JavaLab](https://javalab.org/en/activity_series_of_metals/)"
+    - "[Ductility and Malleability of Metals - JavaLab](https://javalab.org/en/ductile_and_malleable_properties_of_pure_metal/)"
+    - "[Electrolysis & Metal Refining Simulation - JavaLab](https://javalab.org/en/electric_plating/)"
+    - "[Electron Transfer & Redox Game - Interactive Chemistry](https://interactivechemistry.org/ElectronTransfer2020/)"
+    - "[Distillation Separation Simulation - JavaLab](https://javalab.org/en/distillation/)"
+  books:
+    - b1:
+        title: "An Introduction to the Chemistry of Metal Extraction"
+        authors:
+          - "Jim Clark"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Block/3_d-Block_Elements/1b_Properties_of_Transition_Metals/Metallurgy/An_Introduction_to_the_Chemistry_of_Metal_Extraction"
+    - b2:
+        title: "Chemistry 2e — Chapter 18: Representative Metals, Metalloids, and Nonmetals"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/18-introduction"
 ---
-
 # 1. METALLURGY
 
 ![](thomas.png)

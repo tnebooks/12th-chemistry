@@ -1,11 +1,112 @@
 ---
-title: 'Hydroxy Compounds and Ethers'
+title: "Hydroxy Compounds and Ethers"
 categories:
-    - hydroxy-compounds-and-ethers
+  - hydroxy-compounds-and-ethers
 weight: 11
-summary: "This unit explains the classification, nomenclature, methods of preparation, and chemical reactions of alcohols, phenols, and ethers. It describes tests to distinguish alcohols like Lucas and Victor Meyer tests, the acidity of phenols, and electrophilic aromatic substitution reactions. The unit also highlights the synthesis and cleavage of ethers, along with their important industrial and laboratory applications."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "Covers classification, nomenclature, preparation, physical and chemical reactions of alcohols, phenols, and ethers, distinguishing tests (Lucas and Victor Meyer tests), Saytzeff's rule, acidity and electrophilic aromatic substitution of phenols, and Williamson ether synthesis."
+references:
+  videos:
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 1"
+        desc: "Hydroxy Compounds And Ethers - INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2793ffb0-53c8-11ef-b3a2-7da88b45c389.mp4"
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 2"
+        desc: "Alcohols and IUPAC Nomenclature - Structure of the functional group of alcohol"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8186ce0-53d8-11ef-a3f4-af245d8daf9e.mp4"
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 3"
+        desc: "Alcohols and IUPAC Nomenclature - Preparation of alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c489bda0-4d92-11ef-8005-ff4732015827.mp4"
+    - custom:
+        title: "Methods to differentiate primary, secondary and tertiary alcohols"
+        desc: "Alcohols and IUPAC Nomenclature - Methods to differentiate primary, secondary and tertiary alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1e1cd80-2730-11ef-a9d3-f19c8765fcdf.mp4"
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 4"
+        desc: "Alcohols and IUPAC Nomenclature - Methods to differentiate primary, secondary and tertiary alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/590d4d70-4d93-11ef-a2fb-6b86fbc76472.mp4"
+    - custom:
+        title: "Sayteffs rule"
+        desc: "Alcohols and IUPAC Nomenclature - Chemical properties of alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a0e22930-2ed6-11ef-ad4e-db2a8a7aea10.mp4"
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 6"
+        desc: "Alcohols and IUPAC Nomenclature - Chemical properties of alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ca3b2950-4d97-11ef-a76c-d9ee3eb3a67b.mp4"
+    - custom:
+        title: "Elimination Reactions of Alcohols"
+        desc: "Alcohols and IUPAC Nomenclature - Chemical properties of alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1e6ef2a0-9130-11ef-a993-3b3999b1cebe.mp4"
+    - custom:
+        title: "Acidity Of Alcohols"
+        desc: "Alcohols and IUPAC Nomenclature - Acidity of alcohols - Comparison of acidity of 1∞, 2∞and 3∞ alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/06579430-167d-11ee-9d28-cb3384b8d093.mp4"
+    - custom:
+        title: "Hydroxy Compounds And Ethers Part 5"
+        desc: "Alcohols and IUPAC Nomenclature - Acidity of alcohols - Comparison of acidity of 1∞, 2∞and 3∞ alcohols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/50a45eb0-4d95-11ef-a2fb-6b86fbc76472.mp4"
+    - custom:
+        title: "Acidity Of Phenols"
+        desc: "Phenols - Acidity of Phenols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d2448d20-b69e-11ee-81e8-5f37d2f44303.mp4"
+    - custom:
+        title: "Preparation of Phenols I"
+        desc: "Phenols - Preparation of Phenols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df841672-19c2-4533-a13e-38ea0b8d2a5c.mp4"
+    - custom:
+        title: "Preparation of Phenols II"
+        desc: "Phenols - Preparation of Phenols"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4c01ee8-7482-4f62-aee8-aea2ab12aa6a.mp4"
+    - custom:
+        title: "CC53_chemical properties of phenol part-1"
+        desc: "Phenols - Chemical Properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f10c095-bce9-4279-8a25-112c05c1224b.mp4"
+    - custom:
+        title: "Reactions Of Benzene Ring"
+        desc: "Phenols - Reactions of benzene ring - Electrophilic aromatic substitution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/44044eb0-6905-11ee-a2c7-efe9b081a3f9.mp4"
+    - custom:
+        title: "CC54_chemical properties of phenol part-2"
+        desc: "Phenols - Reactions of benzene ring - Electrophilic aromatic substitution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4464e9cf-f453-4b64-a86e-b6c013cfbb2f.mp4"
+    - custom:
+        title: "Williamson Synthesis"
+        desc: "Ethers - Chemical Properties of ethers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e0d5e10-32f8-11ef-8a9a-87396cb9c817.mp4"
+    - custom:
+        title: "Nucleophilic substitution reactions of ethers"
+        desc: "Ethers - Chemical Properties of ethers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d9d7798e-8d84-4e83-928c-568f9d6313a7.mp4"
+    - youtube: iyz48_1khH4
+    - youtube: EnviDtnyyug
+    - youtube: 6UkqjsBegyU
+    - youtube: mNOYdafN5TI
+  links:
+    - "[Build a Molecule & Isomers Simulation - PhET](https://phet.colorado.edu/en/simulations/build-a-molecule)"
+    - "[SN2 Nucleophilic Substitution Game - Interactive Chemistry](https://interactivechemistry.org/SN2/)"
+    - "[SN1 Reaction Mechanism Game - Interactive Chemistry](https://interactivechemistry.org/SN1/)"
+    - "[3D Organic Structure & Functional Group Explorer - MolView](https://molview.org/)"
+    - "[Hydrocarbon & Covalent Bonding Simulator - JavaLab](https://javalab.org/en/hydrocarbon/)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 17: Alcohols and Phenols"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/17-why-this-chapter"
+    - b2:
+        title: "Organic Chemistry — Chapter 18: Ethers and Epoxides; Thiols and Sulfides"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/18-why-this-chapter"
 ---
-
 # 11. HYDROXY COMPOUNDS AND ETHERS
 
 ![](nobel.png)

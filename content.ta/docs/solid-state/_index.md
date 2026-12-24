@@ -1,12 +1,107 @@
 ---
-title: 'திட நிலைமை'
+title: "திட நிலைமை"
 categories:
-    - solid-state
+  - solid-state
 weight: 6
-summary: "இந்த அலகு திடப்பொருட்களின் வகைப்பாடு, படிக வடிவமுடைய மற்றும் வடிவமற்ற திடப்பொருட்களின் வேறுபாடுகள் ஆகியவற்றை விளக்குகிறது. இதில் படிக லட்டீஸ், அலகு கூடு, பொதிவுத்திறன் மற்றும் பிராக் சமன்பாடு ஆகியவை விவரிக்கப்படுகின்றன. மேலும், திடப்பொருட்களில் ஏற்படும் குறைபாடுகள், அவற்றின் மின்சார மற்றும் காந்த பண்புகள் பற்றியும் கூறப்படுகிறது."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "படிக மற்றும் படிகமற்ற திடப்பொருட்கள், படிக திடப்பொருட்களின் வகைப்பாடு, படிக அணிக்கோவைத் தளம் மற்றும் அலகுக்கூடுகள் (SC, BCC, FCC), பிராக் சமன்பாடு, அடர்த்தி கணக்கீடுகள், நெருங்கிப் பொதிந்த அமைப்புகள் மற்றும் படிகக் குறைபாடுகள் (ஷாட்கி, பிராங்கல் மற்றும் வேதிவினைக் கூறு விகிதத்தில் அமையாத குறைபாடுகள்) ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "திடப் பொருட்களின் பொதுப் பண்புகள்"
+        desc: "பாட அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c566d5d0-fc69-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "பண்பு்கள்"
+        desc: "படிக வடிவமுடைய திடப்பொருட்களை வகைப்படுத்துதல் - அயனிப் படிகங்கள் - பண்பு்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/47956760-fc6a-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "படிக வடிவமுடைய திடப்பொருட்களை வகைப்படுத்துதல்"
+        desc: "படிக வடிவமுடைய திடப்பொருட்களை வகைப்படுத்துதல் - அயனிப் படிகங்கள் - பண்பு்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dce448e0-d6e4-11ee-bb04-b1ac583a2274.mp4"
+    - custom:
+        title: "படிக அணிக்கோவைத் தளம் மற்றும் அலகுக்கூடு, முதல்நிலை மற்றும் முதல்நிலை அற்ற அலகுக்கூடுகள்"
+        desc: "படிக அணிக்கோவைத் தளம் மற்றும் அலகுக்கூடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc86ed50-f981-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "CC4_எளிய கனச்சதுர அலகுக்கூடு"
+        desc: "முதல்நிலை மற்றும் முதல்நிலை அற்ற அலகுக் கூடுகள் - எளிய கனச்சதுர அலகுக்கூடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0b09a40-a155-11ee-83dc-a9b30a6c4e64.mp4"
+    - custom:
+        title: "CC3_அலகுக்கூட்டு பரிமாணங்களின் அடிப்படையிலான கணக்கீடுகள்"
+        desc: "முதல்நிலை மற்றும் முதல்நிலை அற்ற அலகுக் கூடுகள் - அலகுக்கூட்டு பரிமாணங்களின் அடிப்படையிலான கணக்கீடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7e6b0f0-aafa-11ee-92fb-0f700d68a7dd.mp4"
+    - custom:
+        title: "அடர்த்தியைக் கணக்கிடுதல்"
+        desc: "முதல்நிலை மற்றும் முதல்நிலை அற்ற அலகுக் கூடுகள் - அடர்த்தியைக் கணக்கிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0646d3f0-50c1-11ef-b427-5758cab534d9.mp4"
+    - custom:
+        title: "கனச்சதுர அலகுக்கூட்டின் அடர்த்தியைக் கணக்கிடுதல்"
+        desc: "முதல்நிலை மற்றும் முதல்நிலை அற்ற அலகுக் கூடுகள் - அடர்த்தியைக் கணக்கிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ce756f0-518a-11ef-bbd3-c9531eb40dfd.mp4"
+    - custom:
+        title: "படிகங்களில் பொதிவு - பகுதி 1"
+        desc: "படிகங்களில் பொதிவு - ஒரு குறிப்பிட்ட திசையில் நேர்கோட்டில் கோளங்களை வரிசைப்படுத்துதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/be34ddb0-11e6-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "படிகங்களில் பொதிவு - பகுதி 2"
+        desc: "படிகங்களில் பொதிவு - ஒரு குறிப்பிட்ட திசையில் நேர்கோட்டில் கோளங்களை வரிசைப்படுத்துதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/01279720-2bb9-11ee-b10d-5b0f0414ba3d.mp4"
+    - custom:
+        title: "கனச்சதுர நெருங்கிப் பொதிவு"
+        desc: "படிகங்களில் பொதிவு - இருபரிமாண நெருங்கிப் பொதிந்த அமைப்பு - AAA வகை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d67eee00-639e-11ef-851d-63d9c4ff5451.mp4"
+    - custom:
+        title: "CC2_பொதிவுத் திறன்"
+        desc: "படிகங்களில் பொதிவு - எளிய கனச்சதுர அமைப்ப - பொதிவுத் திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/02bb58c0-aeda-11ee-85d8-f3dac5eda40d.mp4"
+    - custom:
+        title: "அறுங்கோண மற்றும் கனச்சதுர நெருங்கிப் பொதிந்த அமைப்பு"
+        desc: "படிகங்களில் பொதிவு - அறுங்கோண மறறும் மு்கப்பு மைய கனச்சதுர அமைப்பு - முதல் அடுக்கை உரு்வாக்குதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dddfeb20-9069-11ef-92a2-7bb0b35ad229.mp4"
+    - custom:
+        title: "வெற்றிடங்கள்"
+        desc: "படிகங்களில் பொதிவு - அறுங்கோண மறறும் மு்கப்பு மைய கனச்சதுர அமைப்பு - ஆர விகிதம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3843a010-8e18-11ef-9a1a-d1c4fc5aa332.mp4"
+    - custom:
+        title: "திட நிலைமை - படிக குறைபாடுகள்"
+        desc: "படிக குறைபாடுகள் - ஷாட்கி குறைபாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f93f320-7cae-11ef-8628-3bb67147a7ee.mp4"
+    - youtube: SQMrki3uX2s
+    - youtube: HCWwRh5CXYU
+    - youtube: Cjce4QumZNk
+    - youtube: ajj3henEIEA
+  links:
+    - "[States of Matter & Crystal Phase Simulation - PhET](https://phet.colorado.edu/en/simulations/states-of-matter)"
+    - "[NaCl Ionic Crystal Lattice Simulation - JavaLab](https://javalab.org/en/nacl_ionic_bond/)"
+    - "[Structure of Ice 3D Crystal Lattice - JavaLab](https://javalab.org/en/structure_of_ice_3d/)"
+    - "[Ductility & Metallic Crystal Lattice Simulation - JavaLab](https://javalab.org/en/ductile_and_malleable_properties_of_pure_metal/)"
+    - "[Matchmaker Ionic Bonding Game - Interactive Chemistry](https://interactivechemistry.org/Matchmaker/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 10: Liquids and Solids (Solid State & Crystal Lattices)"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 12: Solids and Modern Materials"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/12%3A_Solids_and_Modern_Materials"
 ---
-
-
 # திட நிலைமை 6
 
 

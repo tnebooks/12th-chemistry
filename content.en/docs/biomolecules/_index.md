@@ -1,11 +1,75 @@
 ---
-title: 'Biomolecules'
+title: "Biomolecules"
 categories:
-    - biomolecules
+  - biomolecules
 weight: 14
-summary: "This unit explains the structure, classification, and biological functions of essential biomolecules like carbohydrates, proteins, nucleic acids, and vitamins. It describes the chemical reactions of glucose and fructose, properties of amino acids, and the structural levels of proteins. The unit also highlights the components of DNA and RNA, along with the vital roles of vitamins and hormones in metabolic processes."
+summary: "Covers structure, classification, and biological functions of carbohydrates (glucose, fructose, disaccharides, polysaccharides), amino acids, peptides, and proteins, enzyme action, lipids, vitamins, nucleic acids (DNA and RNA structure), and hormones."
+references:
+  videos:
+    - custom:
+        title: "CC58_ Monosaccharide"
+        desc: "Carbohydrates - Classification of carbohydrates - Monosaccharides"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82d508f4-5c43-4581-a9ca-e542f4a3e2b5.mp4"
+    - custom:
+        title: "CC37_Structure of Glucose, Part - 1"
+        desc: "Carbohydrates - Glucose"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0bacce0-8726-11f0-9496-bb20f95ecbee.mp4"
+    - custom:
+        title: "CC38_Structure of Glucose, Part - 2"
+        desc: "Carbohydrates - Glucose - Structure of Glucose"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d5abf6d-440c-48bb-8e53-605dbca5002b.mp4"
+    - custom:
+        title: "CC56_Fructose, Preparation"
+        desc: "Carbohydrates - Fructose"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12a76df6-9a0b-40f8-b0c4-586890d326a5.mp4"
+    - custom:
+        title: "CC50_Structure of Disaccharides and Polysaccharides"
+        desc: "Carbohydrates - Polysaccharides"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3e91a9a1-5771-4bd2-8ad7-a5863550c244.mp4"
+    - custom:
+        title: "Proteins Part 1"
+        desc: "Proteins"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a2e5fcf0-5fa8-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "Proteins 2"
+        desc: "Proteins"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eaa7df90-7e39-11ee-86f6-fb1373967e35.mp4"
+    - custom:
+        title: "Enzymes and Lipids"
+        desc: "Proteins - Enzymes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/887b8c40-5deb-11ee-9c0d-2d3c045b2adb.mp4"
+    - custom:
+        title: "CC52_Structure of Nucleic acids"
+        desc: "Nucleic acids - Composition and structure of nucleic acids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ba27adf-021c-441e-b077-435142b416e0.mp4"
+    - youtube: p0soyMv8-Xo
+    - youtube: hok2hyED9go
+    - youtube: Ezp8F7XJHWE
+    - youtube: JQByjprj_mA
+  links:
+    - "[Enzymatic! (Enzyme Action Game) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/enzymatichtml5page.html)"
+    - "[Build a DNA Molecule - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/builddna/)"
+    - "[DNA Replication & Translation Game - Interactive Chemistry](https://interactivechemistry.org/DNAGame2/)"
+    - "[3D Biomolecules (Carbohydrates, Proteins & Nucleic Acids) - Biomodel](https://biomodel.uah.es/en/model3/)"
+    - "[RCSB PDB 3D Protein Structure Viewer](https://www.rcsb.org/3d-view)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 3: Biological Macromolecules"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/3-introduction"
+    - b2:
+        title: "Organic Chemistry — Chapter 25: Biomolecules: Carbohydrates"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/25-why-this-chapter"
 ---
-
 ![](img14.png)
 **G.N. Ramachandran**
 

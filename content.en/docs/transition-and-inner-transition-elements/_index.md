@@ -1,12 +1,82 @@
 ---
-title: 'Transition and Inner Transition Elements'
+title: "Transition and Inner Transition Elements"
 categories:
-    - transition-and-inner-transition-elements
+  - transition-and-inner-transition-elements
 weight: 4
-summary: "This unit explains the chemistry of transition and inner transition elements, focusing on d-block and f-block elements in the periodic table. It describes their electronic configurations, variable oxidation states, magnetic properties, and formation of colored compounds. The unit also highlights the importance of these elements in catalysts, alloys, and industrial applications."
+tags:
+  - quarterly
+summary: "Covers d-block transition elements (electronic configuration, variable oxidation states, magnetic and catalytic properties, alloys, interstitial compounds), important compounds (K2Cr2O7 and KMnO4), and f-block inner transition elements (lanthanoids, lanthanoid contraction, and actinoids)."
+references:
+  videos:
+    - custom:
+        title: "General Trends in Properties of d-block elements - Part 1"
+        desc: "Position of d- block elements in the periodic table"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d223c00-1bfc-11ee-bc1e-97ab23dcb122.mp4"
+    - custom:
+        title: "General Trend in Properties of d-block elements - Part 2"
+        desc: "General trend in properties: - Oxidation state:"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3babddd0-f981-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Catalytic properties"
+        desc: "General trend in properties: - Catalytic properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35aa4714-91f7-49b1-9a35-5485600ceba0.mp4"
+    - custom:
+        title: "Formation of Interstitial compounds and complexes"
+        desc: "General trend in properties: - Formation of interstitial compounds"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d9ceb0d8-c8aa-4a0d-906a-7c8e12c67ae6.mp4"
+    - custom:
+        title: "Oxidising property of potassium dichromate"
+        desc: "important compound of Transition elements - Oxides and Oxoanions of Metals - chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71f7c4c9-f6b1-42e6-a21c-dd2259ee369e.mp4"
+    - custom:
+        title: "Potassium Permanganate"
+        desc: "important compound of Transition elements - Oxides and Oxoanions of Metals - Preparation of KMnO4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d1d05cf0-2b85-4fd7-b818-ce19c45f24cc.mp4"
+    - custom:
+        title: "Oxidising property of potassium permanganate"
+        desc: "important compound of Transition elements - Oxides and Oxoanions of Metals - chemical properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37bba81f-1292-4480-b2a7-a189f2a6ee59.mp4"
+    - custom:
+        title: "F Block elements-Lanthanoids"
+        desc: "f - block elements - Inner trasition elements - position of lanthanide"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8490f564-fa19-4b0d-b93d-269d548b9d8a.mp4"
+    - custom:
+        title: "F- Block elements-Actinoids"
+        desc: "f - block elements - Inner trasition elements - Actinoids"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a972af6c-a502-4e87-b5e7-a66fe057e029.mp4"
+    - youtube: 3Tp2lfnA_UI
+    - youtube: Ia8Utang6PQ
+    - youtube: Sq3ulbR_2Wk
+    - youtube: Noh6m5A92wg
+  links:
+    - "[Periodic Table Electron Configuration Explorer - ChemCollective](https://chemcollective.org/applets/pertable)"
+    - "[Periodic Trends: Ionization & Atomic Radius - AACT](https://teachchemistry.org/classroom-resources/periodic-trends-simulation)"
+    - "[Atomic Radii & Electrostatic Forces Game - Interactive Chemistry](https://interactivechemistry.org/AtomicRadii/)"
+    - "[Interactive Periodic Table (d-Block & f-Block) - Ptable](https://ptable.com/)"
+    - "[Build an Atom Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/build-an-atom)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 19: Transition Metals and Coordination Chemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/19-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 23: Chemistry of Coordination Chemistry"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/23%3A_Chemistry_of_Coordination_Chemistry"
 ---
-
-
 ![Martin Heinrich Klaproth, (1743- 1817)](Martin.png)
 
 Martin Heinrich Klaproth, German chemist who discovered uranium, zirconium and cerium . He described them as distinct elements, though he did not obtain them in the pure metallic state. He verified the discoveries of titanium, tellurium, and strontium, His role is the most significant in systematizing analytical chemistry and mineralogy.

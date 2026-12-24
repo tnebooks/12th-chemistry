@@ -1,11 +1,103 @@
 ---
-title: 'Electro Chemistry'
+title: "Electro Chemistry"
 categories:
-    - electro-chemistry
+  - electro-chemistry
 weight: 9
-summary: "This unit explains electrochemical cells, metallic and electrolytic conductance, and the factors affecting the conductivity of electrolytic solutions. It describes Kohlrausch's law, the Nernst equation, electromotive force (emf) of galvanic cells, and Faraday's laws of electrolysis. The unit also highlights commercial batteries, fuel cells, and the electrochemical mechanism of corrosion."
+tags:
+  - mid-term-2
+summary: "Covers electrolytic conductance, molar and equivalent conductivity, Kohlrausch's law, galvanic cells, standard electrode potentials, thermodynamics of cell reactions and the Nernst equation, Faraday's laws of electrolysis, primary and secondary batteries, fuel cells, and corrosion."
+references:
+  videos:
+    - custom:
+        title: "Conductivity of Electrolytic Solution"
+        desc: "ELECTROCEMISTRY - INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7ebeaf0-6711-11ed-b7b5-f724a7f15f2d.mp4"
+    - custom:
+        title: "Electrochemistry Problems-1"
+        desc: "ELECTROCEMISTRY - INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/550b6c6e-b789-4000-8dbe-52bf9925e087.mp4"
+    - custom:
+        title: "Electrochemistry Problems-2"
+        desc: "ELECTROCEMISTRY - INTRODUCTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42cb4efb-2c5d-4662-a791-327df77b181c.mp4"
+    - custom:
+        title: "Measurements of conductivity of ionic solutions"
+        desc: "Conductivity of electrolytic solution - Measurement of conductivity of ionic solutions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5e8d8a10-8e9c-11ed-872c-79318c28e289.mp4"
+    - custom:
+        title: "Variation of Molar Conductivity with Concentration"
+        desc: "Variation of molar conductivity with concentration"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3334a570-76e5-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "Kohlrausch's Law & Applications of Kohlrausch's Law"
+        desc: "Variation of molar conductivity with concentration - Kohlraush's law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa0b00a0-8aa8-11ed-bfc4-6b04cc52403e.mp4"
+    - custom:
+        title: "Galvanic Cell"
+        desc: "Electrochemical Cell"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c01df570-a30b-11ed-93bb-d98940b68b69.mp4"
+    - custom:
+        title: "Products of Electrolysis"
+        desc: "Electrochemical Cell - Galvanic Cell ( Voltaic cell"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f753aec-4dc7-456f-9767-6ac37af6d3fe.mp4"
+    - custom:
+        title: "Measurement of electrode potential"
+        desc: "Electrochemical Cell - Measurement of electrode potential"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbab29a0-b1e6-11ed-8245-2d3053313a2e.mp4"
+    - custom:
+        title: "Thermodynamics of Cell Reactions"
+        desc: "Thermodynamics of cell reactions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf5c2eb0-ac64-11ed-8e17-833c37c89e31.mp4"
+    - custom:
+        title: "Nernst Equation"
+        desc: "Thermodynamics of cell reactions - Nernst equation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d39c8630-b38b-11ed-b6ea-49e6d0ba152e.mp4"
+    - custom:
+        title: "CC39_Faraday’s Laws of electrolysis"
+        desc: "Thermodynamics of cell reactions - Nernst equation - Faraday’s Laws of electrolysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ea7e8d44-dacf-4913-8b5a-e4aa122b00eb.mp4"
+    - custom:
+        title: "Leclanche cell and Mercury button cell"
+        desc: "Thermodynamics of cell reactions - Nernst equation - Leclanche cell"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10485717-afa7-4348-afde-98af542b8c1e.mp4"
+    - custom:
+        title: "Lead storage battery and Recharge of the cell"
+        desc: "Thermodynamics of cell reactions - Nernst equation - Secondary batteries"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/50ea8ac2-8603-4519-8ad5-cbe4d60a053e.mp4"
+    - youtube: ExoR98GwjSs
+    - youtube: 9blB-uMTIAM
+    - youtube: jousNNceCXs
+    - youtube: sLq6DoNwn3g
+  links:
+    - "[Galvanic/Voltaic Cells Simulation - AACT](https://teachchemistry.org/classroom-resources/voltaic-cells)"
+    - "[Battery (Redox & Electrochemical Cell) Simulation - CK-12](https://interactives.ck12.org/simulations/chemistry/redox-reaction/app/index.html)"
+    - "[Chemical Cell (Voltaic & Daniell Cell) Simulation - JavaLab](https://javalab.org/en/chemical_cell/)"
+    - "[Standard Reduction Potentials Simulation - JavaLab](https://javalab.org/en/standard_reduction_potentials/)"
+    - "[Electrolysis of Water & Electroplating Simulation - JavaLab](https://javalab.org/en/electrolysis_of_water/)"
+    - "[Fuel Cell Interactive Simulation - JavaLab](https://javalab.org/en/fuel_cell/)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 17: Electrochemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 20: Electrochemistry"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/20%3A_Electrochemistry"
 ---
-
 # 9. ELECTRO CHEMISTRY
 
 ![](walther.png)

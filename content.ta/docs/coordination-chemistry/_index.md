@@ -1,13 +1,113 @@
 ---
-title: 'அணைவு வேதியியல்'
+title: "அணைவு வேதியியல்"
 categories:
-    - coordination-chemistry
+  - coordination-chemistry
 weight: 5
-summary: "இந்த அலகு அணைவுச் சேர்மங்களின் வேதியியல், அவற்றின் பெயரிடும் முறை மற்றும் Werner கொள்கை ஆகியவற்றை விளக்குகிறது. இதில் அணைவுச் சேர்மங்களின் பிணைப்புகள் மற்றும் பண்புகளைப் புரிந்து கொள்ள இணைதிறன் பிணைப்புக் கொள்கை (VBT) மற்றும் படிகப்புலக் கொள்கை (CFT) விவரிக்கப்படுகின்றன. மேலும், இச்சேர்மங்களின் மாற்றியங்கள், நிலைப்புத்தன்மை மற்றும் உயிரியல் அமைப்புகளில் அவற்றின் முக்கியத்துவம் பற்றியும் கூறப்படுகிறது."
+tags:
+  - mid-term-2
+summary: "அணைவுச் சேர்மங்கள் மற்றும் இரட்டை உப்புகள், வெர்னர் கொள்கை, IUPAC பெயரிடும் முறை, அமைப்பு மற்றும் புறவெளி மாற்றியங்கள், இணைதிறன் பிணைப்புக் கொள்கை (VBT), படிகப்புலக் கொள்கை (CFT), உலோக கார்பனைல்கள், நிலைப்புத்தன்மை மாறிலிகள் மற்றும் உயிரியல், தொழில்துறை பயன்பாடுகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "அணைவுச் சேர்மங்கள் மற்றும் இரட்டை உப்புகள்"
+        desc: "அணைவுச் சேர்மங்கள் மற்றும் இரட்டை உப்புகள - அணைவுச் சேர்மங்கள் மற்றும் இரட்டை உப்புக்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85544180-8e9b-11ed-872c-79318c28e289.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்கள் மற்றும் இரட்டை உப்புகள்"
+        desc: "அணைவுச் சேர்மங்கள் பற்றிய வேர்னர் ன் கொள்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6a576f80-8aa7-11ed-bfc4-6b04cc52403e.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்களோடு தொடர்புடைய சில முக்கியமான கலைச்சொற்களின் வரையறைகள்"
+        desc: "அணைவுச் சேர்மங்களோடு தொடர்புடைய சில முக்கியமான கலைச்சொற்களின் வரையறைகள் - அணைவு உட்பொருள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e807e40-fc65-11ed-8ade-b14a57f79e4c.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்களுக்குப் பெயரிடுதல்"
+        desc: "அணைவுச் சேர்மங்களுக்குப் பெயரிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/221e6360-8a5a-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - பகுதி 1"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - கட்டமைப்பு மாற்றியங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/878a3a60-5f32-11ed-9c23-1b58564ac46b.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - பகுதி 2"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - கட்டமைப்பு மாற்றியங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6bc04840-670e-11ed-8b22-65fad9cf79c1.mp4"
+    - custom:
+        title: "CC5_ஒளிசுழற்சி மாற்றியம்"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - ஒளிசுழற்சி மாற்றியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2530eef0-b773-11ee-9777-79b53289b378.mp4"
+    - custom:
+        title: "CC6_ஒளிசுழற்சி மாற்றியம்"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - ஒளிசுழற்சி மாற்றியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/698996a0-bb70-11ee-bc68-49ddde87a70a.mp4"
+    - custom:
+        title: "இணைதிறன் பிணைப்புக்கொள்கை"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - இணைதிறன் பிணைப்புக்கொள்கை - முக்கிய கருதுகோள்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9b3a512b-42d4-4e3b-84f8-c9f819036b24.mp4"
+    - custom:
+        title: "CC1_படிக புலக் கொள்கை"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3ced8430-4280-11ee-aa4f-2f2e03f0dae1.mp4"
+    - custom:
+        title: "CC7_எண்முகி அணைவுகளில் படிக புலப்பிளப்பு"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - எண்முகி அணைவுகளில் படிகபுலப் பிளப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eadb0c20-c1a6-11ee-8630-cd2a35e5e12d.mp4"
+    - custom:
+        title: "CC8_நான்முகி அணைவுகளில் படிக புலப்பிளப்பு"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - நான்முகி அணைவுகளில் படிகபுலப் பிளப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4e91af0-c187-11ee-820a-cb5f94c676b4.mp4"
+    - custom:
+        title: "CC9_ஈனிகளின் தன்மையும் படிக புல பிளப்பும்"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - ஈனிகளின் தன்மையும் படிக புல பிளப்பும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806cb5d0-c5b3-11ee-9e4e-11cc445e599f.mp4"
+    - custom:
+        title: "CC11_ஈனிகளின் தன்மையும் படிக புலப்பிளப்பு"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - ஈனிகளின் தன்மையும் படிக புல பிளப்பும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e929380-e771-11ee-90d4-f9a2b44e0180.mp4"
+    - custom:
+        title: "CC10_எண்முகி அணைவுகளில் d எலக்ட்ரான் பங்கீடு"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - எண்முகி அணைவுகளில் d எலக்ட்ரான் பங்கீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6452200-cd8e-11ee-85a3-a52fcff4eb1d.mp4"
+    - custom:
+        title: "எண்முகி அணைவுகளில் d எலக்ட்ரான் பங்கீடு"
+        desc: "அணைவுச் சேர்மங்களில் காணப்படும் மாற்றியம் - படிக புலக் கொள்கை - எண்முகி அணைவுகளில் d எலக்ட்ரான் பங்கீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4faf4d70-8e19-11ef-922b-47035f476914.mp4"
+    - custom:
+        title: "உலோக அணைவுச் சேர்மங்களின் நிலைப்புத் தன்மை"
+        desc: "உலோக அணைவுச் சேர்மங்களின் நிலைப்புத் தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/69c0b9a0-670c-11ed-8b22-65fad9cf79c1.mp4"
+    - custom:
+        title: "அணைவுச் சேர்மங்களின் முக்கியத்துவம் மற்றும் பயன்கள்"
+        desc: "Importance and applications of coordination complexes - அணைவுச் சேர்மங்களின் முக்கியத்துவம் மற்றும் பயன்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/971ae940-173a-11ef-aa1a-89eaab4763c0.mp4"
+    - youtube: igyKR_NwD78
+    - youtube: yeNtqjE0dJw
+    - youtube: KoavESyfFGI
+    - youtube: V1WSesBeURw
+  links:
+    - "[Metal-Ligand Binding Virtual Lab - ChemCollective](https://chemcollective.org/activities/autograded/123)"
+    - "[Molecule Shapes (Octahedral & Tetrahedral Geometry) - PhET](https://phet.colorado.edu/en/simulations/molecule-shapes)"
+    - "[3D Molecular & Complex Structure Viewer - MolView](https://molview.org/)"
+    - "[Periodic Table & Transition Metal Orbitals - Ptable](https://ptable.com/)"
+    - "[Virtual Lab Stockroom (Complex Ion Equilibria) - ChemCollective](https://chemcollective.org/vlab)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 19: Transition Metals and Coordination Chemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/19-introduction"
+    - b2:
+        title: "Coordination Chemistry — Supplemental Modules"
+        authors:
+          - "Chemistry LibreTexts Contributors"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Coordination_Chemistry"
 ---
-
-
-
 # அலகு 5
 # அணைவு வேதியியல்
 

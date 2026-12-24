@@ -1,12 +1,91 @@
 ---
-title: 'கரிம நைட்ரஜன் சேர்மங்கள்'
+title: "கரிம நைட்ரஜன் சேர்மங்கள்"
 categories:
-    - organic-nitrogen-compounds
+  - organic-nitrogen-compounds
 weight: 13
-summary: "இந்த அலகு நைட்ரோ சேர்மங்கள், அமீன்கள் மற்றும் டயசோனியம் உப்புகளின் தயாரிப்பு முறைகள், பெயரிடுதல் மற்றும் பண்புகளை விளக்குகிறது. இதில் அமீன்களின் காரத்தன்மை, எலக்ட்ரான் கவர் பதிலீட்டு வினைகள் மற்றும் பிரைமரி, செகண்டரி, டெர்ஷியரி அமீன்களை வேறுபடுத்தும் சோதனைகள் விவரிக்கப்படுகின்றன. மேலும், அல்கைல் சயனைடுகள், ஐசோசயனைடுகள் மற்றும் தொகுப்பு வேதியியலில் டயசோனியம் உப்புகளின் முக்கியத்துவம் பற்றியும் கூறப்படுகிறது."
+tags:
+  - mid-term-2
+summary: "நைட்ரோ சேர்மங்கள் (நைட்ரோஆல்கேன்கள், நைட்ரோபென்சீன்), அமீன்கள் (காரத்தன்மை, கேப்ரியல் தாலிமைடு, ஹாஃப்மன், ஹின்ஸ்பர்க் சோதனைகள்), பென்சீன் டயசோனியம் உப்புகள் (சான்ட்மேயர், இணைப்பு வினைகள்) மற்றும் அல்கைல் சயனைடுகள், ஐசோசயனைடுகளின் பெயரிடுதல், தயாரிப்பு முறைகள் மற்றும் வேதிவினைகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "நைட்ரோ சேர்மங்கள்"
+        desc: "நைட்ரோ சேர்மங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df52502d-9243-45c7-8189-b6218c50c278.mp4"
+    - custom:
+        title: "நைட்ரோ ஆல்கேன்களுக்குப் பெயரிடுதல்"
+        desc: "நைட்ரோ சேர்மங்கள் - நைட்ரோ ஆல்கேன்களுக்குப் பெயரிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13d35983-85e5-4b8e-834d-bb8586517957.mp4"
+    - custom:
+        title: "நைட்ரோ ஆல்கேன்களின் மாற்றியம்"
+        desc: "நைட்ரோ சேர்மங்கள் - மாற்றியம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf6bcaa0-09e4-491b-9b6c-5eeacefa78f8.mp4"
+    - custom:
+        title: "நைட்ரோ ஆல்கேன்களின் அமிலத் தன்மை"
+        desc: "நைட்ரோ சேர்மங்கள் - நைட்ரோ ஆல்கேன்களின் அமிலத் தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/973cb65a-5433-4ede-a537-d37201073bf3.mp4"
+    - custom:
+        title: "நைட்ரோஅரீன்களின் தயாரிப்பு"
+        desc: "நைட்ரோ சேர்மங்கள் - நைட்ரோ ஆல்கேன்களை தயாரித்தல் - நேரடி நைட்ரோ ஏற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b8aa29eb-1810-4247-ba76-e5c24fb3b9ad.mp4"
+    - custom:
+        title: "நைட்ரோ பென்சீனின் எலக்ட்ரான் கவர் பொருள் பதிலீட்டு வினைகள்"
+        desc: "நைட்ரோ சேர்மங்கள் - நைட்ரோ ஆல்கேன்களின் வேதிப்பண்புகள் - எலக்ட்ரான் கவர் பொருள் பதிலீட்டு வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/39aef380-6903-11ef-af36-69eaa15c072b.mp4"
+    - custom:
+        title: "அமீன்களின் வடிவமைப்பு மற்றும் அமீன்களின் பொதுவான தயாரிப்பு முறைகள்"
+        desc: "அமீன்கள் வகைப்படுத்துதல் - அமீன்களின் வடிவமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1fc4cce0-bb90-11ee-9bb8-d94dc859af4f.mp4"
+    - custom:
+        title: "அனிலீனின் கார வலிமை"
+        desc: "அமீன்கள் வகைப்படுத்துதல் - வேதிப் பண்புகள் - அனிலீனின் கார வலிமை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a957860-69ec-11ef-a747-ed7ba7b2b816.mp4"
+    - custom:
+        title: "அனிலீனின் எலக்ட்ரான் கவர் பொருள் பதிலீட்டு வினைகள்"
+        desc: "அமீன்கள் வகைப்படுத்துதல் - வேதிப் பண்புகள் - அனிலீனின் எலக்ட்ரான் கவர்பொருள் பதிலீட்டு வினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/843c4650-66d3-11ef-b235-e91ff3fe5b0b.mp4"
+    - custom:
+        title: "டையசோனியம் உப்புகள்"
+        desc: "டையசோனியம் உப்புகள் - உடனிசைவு அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8a5ba50-5dce-11ee-97a5-4f4c2441b396.mp4"
+    - custom:
+        title: "சயனைடுகள் - அறிமுகம், தயாரிக்கும் முறைகள் மற்றும் பெயரிடுதல்"
+        desc: "சயனைடுகள் மற்றும் ஐசோசயனைடுகள் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/46b06430-67a3-11ef-a9a4-3beea32bddd9.mp4"
+    - custom:
+        title: "சயனைடுகளின் பண்புகள்"
+        desc: "சயனைடுகள் மற்றும் ஐசோசயனைடுகள் - சயனைடுகளின் பண்புகள் - இயற்பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b826120-8570-11ef-9c19-b5ef90a4640d.mp4"
+    - custom:
+        title: "CC55_ஆல்கைல் ஐசோசயனைடுகள்"
+        desc: "சயனைடுகள் மற்றும் ஐசோசயனைடுகள் - கரிம நைட்ரஜன் சேர்மங்களின் பயண்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f1587c9-8a85-41be-8092-205d55113015.mp4"
+    - youtube: UzT_pqsaa3s
+    - youtube: QHdtj8gUXpw
+    - youtube: CApM8s3-C-M
+    - youtube: kFNMB3rY9Ls
+  links:
+    - "[Ketone Crush & Functional Group Recognition - Interactive Chemistry](https://interactivechemistry.org/IntroPageKetoneCrush/)"
+    - "[3D Amine, Nitro & Diazonium Visualizer - MolView](https://molview.org/)"
+    - "[Build a Molecule (Organic Nitrogen Isomers) - PhET](https://phet.colorado.edu/en/simulations/build-a-molecule)"
+    - "[Acid-Base Solutions (Amine Basicity & pH) - PhET](https://phet.colorado.edu/en/simulations/acid-base-solutions)"
+    - "[PubChem 3D Compound & Functional Group Explorer - NCBI](https://pubchem.ncbi.nlm.nih.gov/)"
+  books:
+    - b1:
+        title: "Organic Chemistry — Chapter 24: Amines and Heterocycles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/24-why-this-chapter"
+    - b2:
+        title: "Organic Chemistry — Chapter 20: Carboxylic Acids and Nitriles"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/20-why-this-chapter"
 ---
-
-
 # கரிம நைட்ரஜன் சேர்மங்கள் 13
 
 ## கற்றலின் நோக்கங்கள் :

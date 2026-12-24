@@ -1,11 +1,75 @@
 ---
-title: 'உயிர்க்கூறு சேர்மங்கள்'
+title: "உயிர்க்கூறு சேர்மங்கள்"
 categories:
-    - biomolecules
+  - biomolecules
 weight: 14
-summary: "இந்த அலகு கார்போஹைட்ரேட்டுகள், புரோட்டீன்கள், நியூக்ளிக் அமிலங்கள் மற்றும் வைட்டமின்கள் போன்ற முக்கிய உயிரியல் மூலக்கூறுகளின் கட்டமைப்பு மற்றும் செயல்பாடுகளை விளக்குகிறது. இதில் குளுக்கோஸ், பிரக்டோஸின் வேதிவினைகள், அமினோ அமிலங்களின் வகைப்பாடு மற்றும் புரோட்டீன்களின் முப்பரிமாண அமைப்பு விவரிக்கப்படுகின்றன. மேலும், DNA, RNA ஆகியவற்றின் கூறுகள் மற்றும் மனித உடலின் வளர்ச்சி மற்றும் வளர்சிதை மாற்றத்தில் ஹார்மோன்களின் முக்கியத்துவம் பற்றியும் கூறப்படுகிறது."
+summary: "கார்போஹைட்ரேட்டுகள் (குளுக்கோஸ், பிரக்டோஸ், இருசர்க்கரைகள், கூட்டுச்சர்க்கரைகள்), அமினோ அமிலங்கள், பெப்டைடுகள் மற்றும் புரோட்டீன்களின் அமைப்பு, நொதிகள், லிப்பிடுகள், வைட்டமின்கள், நியூக்ளிக் அமிலங்கள் (DNA மற்றும் RNA) மற்றும் ஹார்மோன்களின் கட்டமைப்பு மற்றும் உயிரியல் செயல்பாடுகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "CC58_மோனோசாக்கரைடு"
+        desc: "கார்போஹைட்ரேட்டுகள் - கார்போஹைட்ரேட்டுகள் வகைப்பாடு - மானோ சாக்கரை டுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82d508f4-5c43-4581-a9ca-e542f4a3e2b5.mp4"
+    - custom:
+        title: "CC37_குளுக்கோஸின் அமைப்பு, Part - 1"
+        desc: "கார்போஹைட்ரேட்டுகள் - குளுக்கோஸ்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0bacce0-8726-11f0-9496-bb20f95ecbee.mp4"
+    - custom:
+        title: "CC38_குளுக்கோஸின் அமைப்பு, Part - 2"
+        desc: "கார்போஹைட்ரேட்டுகள் - குளுக்கோஸ் - குளுக்கோஸின் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d5abf6d-440c-48bb-8e53-605dbca5002b.mp4"
+    - custom:
+        title: "CC56_பிரக்டோஸ், தயாரிப்பு"
+        desc: "கார்போஹைட்ரேட்டுகள் - பிரக்டோஸ்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12a76df6-9a0b-40f8-b0c4-586890d326a5.mp4"
+    - custom:
+        title: "CC50_டைசாக்கரைடுகள் மற்றும் பாலிசாக்கரைடுகளின் அமைப்பு"
+        desc: "கார்போஹைட்ரேட்டுகள் - பாலி சாக்கரைடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3e91a9a1-5771-4bd2-8ad7-a5863550c244.mp4"
+    - custom:
+        title: "புரதங்கள் 1"
+        desc: "புரதங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a2e5fcf0-5fa8-11ee-b820-df37f47efb1b.mp4"
+    - custom:
+        title: "புரதங்கள் 2"
+        desc: "புரதங்கள் - புரதங்களின் அமைப்பு - இழை புரதங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eaa7df90-7e39-11ee-86f6-fb1373967e35.mp4"
+    - custom:
+        title: "நொதிகள் மற்றும் லிப்பிடுகள்"
+        desc: "புரதங்கள் - நொதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/887b8c40-5deb-11ee-9c0d-2d3c045b2adb.mp4"
+    - custom:
+        title: "CC52_நியூக்ளிக் அமிலங்களின் அமைப்பு"
+        desc: "நியூக்ளிக் அமிலங்கள் - நியூக்ளிக் அமிலங்களின் இயல்பு மற்றும் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ba27adf-021c-441e-b077-435142b416e0.mp4"
+    - youtube: p0soyMv8-Xo
+    - youtube: hok2hyED9go
+    - youtube: Ezp8F7XJHWE
+    - youtube: JQByjprj_mA
+  links:
+    - "[Enzymatic! (Enzyme Action Game) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/enzymatichtml5page.html)"
+    - "[Build a DNA Molecule - Learn.Genetics](https://learn.genetics.utah.edu/content/basics/builddna/)"
+    - "[DNA Replication & Translation Game - Interactive Chemistry](https://interactivechemistry.org/DNAGame2/)"
+    - "[3D Biomolecules (Carbohydrates, Proteins & Nucleic Acids) - Biomodel](https://biomodel.uah.es/en/model3/)"
+    - "[RCSB PDB 3D Protein Structure Viewer](https://www.rcsb.org/3d-view)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 3: Biological Macromolecules"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/3-introduction"
+    - b2:
+        title: "Organic Chemistry — Chapter 25: Biomolecules: Carbohydrates"
+        authors:
+          - "John McMurry"
+        publisher: "OpenStax"
+        edition: "10th Edition"
+        url: "https://openstax.org/books/organic-chemistry/pages/25-why-this-chapter"
 ---
-
 # 14. உயிரியல் மூலக்கூறுகள்
 ![](image.png)
 ## G.N இராமச்சந்திரன்

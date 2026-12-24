@@ -1,11 +1,82 @@
 ---
-title: 'இடைநிலை மற்றும் உள்இடைநிலைத் தனிமங்கள்'
+title: "இடைநிலை மற்றும் உள்இடைநிலைத் தனிமங்கள்"
 categories:
-    - transition-and-inner-transition-elements
+  - transition-and-inner-transition-elements
 weight: 4
-summary: "இந்த அலகு மாற்று மற்றும் உள் மாற்று மூலக்கூறுகளின் வேதியியலை விளக்குகிறது. இதில் d-பிளாக் மற்றும் f-பிளாக் மூலக்கூறுகளின் மின்னணு அமைப்பு, மாறுபடும் ஆக்சிடேஷன் நிலைகள் மற்றும் காந்த பண்புகள் விவரிக்கப்படுகின்றன. மேலும் இவை நிறமுள்ள சேர்மங்கள் உருவாக்குதல் மற்றும் தொழில்துறை பயன்பாடுகளில் உள்ள முக்கியத்துவம் பற்றியும் கூறப்படுகிறது."
+tags:
+  - quarterly
+summary: "d-தொகுதி இடைநிலைத் தனிமங்களின் எலக்ட்ரான் அமைப்பு, மாறுபடும் ஆக்சிஜனேற்ற நிலைகள், காந்த மற்றும் வினையூக்கப் பண்புகள், உலோகக் கலவைகள், இடைச்செருகல் சேர்மங்கள், முக்கிய சேர்மங்கள் (K2Cr2O7, KMnO4) மற்றும் f-தொகுதி உள்இடைநிலைத் தனிமங்களான லாந்தனாய்டுகள் மற்றும் ஆக்டினாய்டுகளை விளக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "d - தொகுதி தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்குகள் - பகுதி 1"
+        desc: "தனிம வரிசை அட்டவணையில் d தொகுதி தனிமங்களின் இடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d223c00-1bfc-11ee-bc1e-97ab23dcb122.mp4"
+    - custom:
+        title: "d - தொகுதி தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்குகள் - பகுதி 2"
+        desc: "இடைநிலை தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்கு - ஆக்ஸினேற்ற நிலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3babddd0-f981-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "வினையூக்கி பண்புகள்"
+        desc: "இடைநிலை தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்கு - வினையூக்கி பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35aa4714-91f7-49b1-9a35-5485600ceba0.mp4"
+    - custom:
+        title: "இடைச்செருகல் சேர்மங்களை உருவாக்குதல் மற்றும் அணைவுச் சேர்மங்களை உருவாக்குதல்"
+        desc: "இடைநிலை தனிமங்களின் பண்புகளில் காணப்படும் பொதுவான போக்கு - இடைச்செருகல் சேர்மங்களை உருவாக்குதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d9ceb0d8-c8aa-4a0d-906a-7c8e12c67ae6.mp4"
+    - custom:
+        title: "பொட்டாசியம் டைகுரோமேட்டின் ஆக்சிஜனேற்றப் பண்பு"
+        desc: "இடைநிலை தனிமங்களின் முக்கியமான சேர்மங்கள் - ஆக்சைடு மற்றும் ஆக்சோ நேரனியகள் - வேதியியல் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71f7c4c9-f6b1-42e6-a21c-dd2259ee369e.mp4"
+    - custom:
+        title: "பொட்டாசியம் பெர்மாங்கனேட்"
+        desc: "இடைநிலை தனிமங்களின் முக்கியமான சேர்மங்கள் - ஆக்சைடு மற்றும் ஆக்சோ நேரனியகள் - பொட்டாசியம் பெர்மாங்கனேட் KMnO4 தயாரித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d1d05cf0-2b85-4fd7-b818-ce19c45f24cc.mp4"
+    - custom:
+        title: "பொட்டாசியம் பெர்மாங்கனேட் - ஆக்சிஜனேற்றப் பண்பு"
+        desc: "இடைநிலை தனிமங்களின் முக்கியமான சேர்மங்கள் - ஆக்சைடு மற்றும் ஆக்சோ நேரனியகள் - வேதியியல் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37bba81f-1292-4480-b2a7-a189f2a6ee59.mp4"
+    - custom:
+        title: "F-தொகுதி தனிமங்கள் -லாந்தனாய்டுகள்"
+        desc: "f - தொகுதி தனிமங்கள் - உள் இடைநிலைத் தனிமங்கள் - தனிம வரிசை அட்டவணையில் லாந்தனாயிடுகளின் இடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8490f564-fa19-4b0d-b93d-269d548b9d8a.mp4"
+    - custom:
+        title: "f-தொகுதி தனிமங்கள்-ஆக்டினாய்டுகள்"
+        desc: "f - தொகுதி தனிமங்கள் - உள் இடைநிலைத் தனிமங்கள் - ஆக்டினாய்டுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a972af6c-a502-4e87-b5e7-a66fe057e029.mp4"
+    - youtube: 3Tp2lfnA_UI
+    - youtube: Ia8Utang6PQ
+    - youtube: Sq3ulbR_2Wk
+    - youtube: Noh6m5A92wg
+  links:
+    - "[Periodic Table Electron Configuration Explorer - ChemCollective](https://chemcollective.org/applets/pertable)"
+    - "[Periodic Trends: Ionization & Atomic Radius - AACT](https://teachchemistry.org/classroom-resources/periodic-trends-simulation)"
+    - "[Atomic Radii & Electrostatic Forces Game - Interactive Chemistry](https://interactivechemistry.org/AtomicRadii/)"
+    - "[Interactive Periodic Table (d-Block & f-Block) - Ptable](https://ptable.com/)"
+    - "[Build an Atom Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/build-an-atom)"
+  books:
+    - b1:
+        title: "Chemistry 2e — Chapter 19: Transition Metals and Coordination Chemistry"
+        authors:
+          - "Paul Flowers"
+          - "Klaus Theopold"
+          - "Richard Langley"
+          - "William R. Robinson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/chemistry-2e/pages/19-introduction"
+    - b2:
+        title: "Chemistry: The Central Science — Chapter 23: Chemistry of Coordination Chemistry"
+        authors:
+          - "Theodore E. Brown"
+          - "H. Eugene LeMay"
+          - "Bruce E. Bursten"
+          - "Catherine Murphy"
+          - "Patrick Woodward"
+          - "Matthew E. Stoltzfus"
+        publisher: "Chemistry LibreTexts"
+        url: "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/23%3A_Chemistry_of_Coordination_Chemistry"
 ---
-
 # இடைநிலை மற்றும் உள்இடைநிலைத் தனிமங்கள்
 
 ![மார்ட்டின் ஹெய்ன் ரிக் கிளாப்ரோத் (1743 – 1817)](Martin.png)
