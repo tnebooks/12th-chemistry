@@ -5,5 +5,3 @@ categories:
     - chemistry
 weight: 1
 --- 
-
-வேதியியல்
